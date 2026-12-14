@@ -4,3 +4,4 @@
 DESIGN/
 .playwright-mcp/
 __pycache__/
+.env
