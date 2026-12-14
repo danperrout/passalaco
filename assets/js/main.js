@@ -119,26 +119,42 @@ const fallbackFantasias = [ // Seus dados de fallback
 
 const costumeViewDataKey = 'costumeViewData';
 const costumeImageClickDataKey = 'costumeImageClickData';
+const storageCache = new Map();
+const storageFlushTimers = new Map();
 
-function getCostumeDataFromStorage(key, costumeId) {
-    try {
-        const dataStore = JSON.parse(localStorage.getItem(key)) || {};
-        return dataStore[costumeId] || { count: 0, lastEventTime: 0 };
-    } catch (e) {
-        return { count: 0, lastEventTime: 0 };
-    }
-}
-
-function handleCostumeEvent(key, costumeId) {
+function loadStorageStore(key) {
+    if (storageCache.has(key)) return storageCache.get(key);
     let dataStore = {};
-    const oneMinuteInMillis = 1 * 60 * 1000;
-    const currentTime = Date.now();
-
     try {
         dataStore = JSON.parse(localStorage.getItem(key)) || {};
     } catch (e) {
         dataStore = {};
     }
+    storageCache.set(key, dataStore);
+    return dataStore;
+}
+
+function scheduleStorageFlush(key) {
+    if (storageFlushTimers.has(key)) return;
+    storageFlushTimers.set(key, setTimeout(() => {
+        storageFlushTimers.delete(key);
+        try {
+            localStorage.setItem(key, JSON.stringify(storageCache.get(key) || {}));
+        } catch (e) {
+            // armazenamento cheio ou bloqueado: segue sem contar
+        }
+    }, 500));
+}
+
+function getCostumeDataFromStorage(key, costumeId) {
+    const dataStore = loadStorageStore(key);
+    return dataStore[costumeId] || { count: 0, lastEventTime: 0 };
+}
+
+function handleCostumeEvent(key, costumeId) {
+    const dataStore = loadStorageStore(key);
+    const oneMinuteInMillis = 1 * 60 * 1000;
+    const currentTime = Date.now();
 
     const entry = dataStore[costumeId] || { count: 0, lastEventTime: 0 };
     let currentCount = entry.count;
@@ -146,11 +162,7 @@ function handleCostumeEvent(key, costumeId) {
     if (currentTime - entry.lastEventTime > oneMinuteInMillis) {
         currentCount = entry.count + 1;
         dataStore[costumeId] = { count: currentCount, lastEventTime: currentTime };
-        try {
-            localStorage.setItem(key, JSON.stringify(dataStore));
-        } catch (e) {
-            // armazenamento cheio ou bloqueado: segue sem contar
-        }
+        scheduleStorageFlush(key);
     }
     return currentCount;
 }
@@ -221,13 +233,19 @@ function trackEvent(eventName, props = {}) {
     }
 }
 
+function activeViewsPeriod() {
+    if (state.ordem === 'views-month') return 'month';
+    if (state.ordem === 'views-year') return 'year';
+    return 'all';
+}
+
 function getRankingViews(costumeId, period = 'all') {
-    const entry = ranking.fantasias && ranking.fantasias[String(costumeId)];
+    const entry = ranking.fantasias && ranking.fantasias[costumeId];
     const localCount = getCostumeDataFromStorage(costumeViewDataKey, costumeId).count;
-    if (!entry) return localCount;
+    if (!entry) return period === 'all' ? localCount : 0;
     if (period === 'month') return entry.m || 0;
     if (period === 'year') return entry.a || 0;
-    return entry.t || localCount;
+    return Math.max(entry.t || 0, localCount);
 }
 
 function indexSearchText() {
@@ -531,6 +549,7 @@ function createCostumeCard(fantasia) {
         <span class="card-media">
             <img alt="" decoding="async">
             <span class="card-id"></span>
+            <span class="card-views"></span>
             <span class="media-placeholder" hidden>Imagem não disponível</span>
         </span>
         <span class="card-body">
@@ -543,6 +562,12 @@ function createCostumeCard(fantasia) {
     img.dataset.src = fantasia.imgUrl;
     img.alt = name;
     card.querySelector('.card-id').textContent = `#${fantasia._id}`;
+    const viewsPeriod = activeViewsPeriod();
+    const viewsCount = getRankingViews(fantasia._id, viewsPeriod);
+    const viewsEl = card.querySelector('.card-views');
+    const periodLabel = viewsPeriod === 'month' ? 'nos últimos 30 dias' : (viewsPeriod === 'year' ? 'no último ano' : 'no total');
+    viewsEl.innerHTML = `<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.2C4.6 3.2 1.8 5.4.8 8c1 2.6 3.8 4.8 7.2 4.8s6.2-2.2 7.2-4.8C14.2 5.4 11.4 3.2 8 3.2Zm0 7.8a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm0-4.8a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6Z"/></svg><span>${numberFormat.format(viewsCount)}</span>`;
+    viewsEl.title = `${numberFormat.format(viewsCount)} ${viewsCount === 1 ? 'visualização' : 'visualizações'} ${periodLabel}`;
     if (videos[fantasia._id]) {
         // ▶ quando tem vídeo; ícone de várias fotos quando são só posts
         const hasVideo = videos[fantasia._id].some(v => v.video);
@@ -1354,10 +1379,16 @@ function render({ history: historyMode = 'push' } = {}) {
             return state.dir === 'asc' ? cmp : -cmp;
         });
     } else if (state.ordem === 'views' || state.ordem.startsWith('views-')) {
-        const period = state.ordem === 'views-month' ? 'month' : (state.ordem === 'views-year' ? 'year' : 'all');
+        const period = activeViewsPeriod();
+        const primaryScore = new Map();
+        const allTimeScore = new Map();
+        for (const f of filtered) {
+            primaryScore.set(f._id, getRankingViews(f._id, period));
+            allTimeScore.set(f._id, getRankingViews(f._id, 'all'));
+        }
         filtered.sort((a, b) =>
-            getRankingViews(b._id, period) - getRankingViews(a._id, period) ||
-            getRankingViews(b._id, 'all') - getRankingViews(a._id, 'all'));
+            primaryScore.get(b._id) - primaryScore.get(a._id) ||
+            allTimeScore.get(b._id) - allTimeScore.get(a._id));
     } else if (searchTerm) {
         // Com vídeo ou post, nome que contém a busca conta como resultado exato (vem antes)
         const rank = f => {
