@@ -603,7 +603,7 @@ function createCostumeCard(fantasia) {
 
     // Categoria só aparece quando não é a categoria que já está aberta
     const meta = [displayValue(fantasia.sexo), displayValue(fantasia.tipo)];
-    if (!state.categoria) meta.unshift(fantasia.categoriaNome);
+    if (!state.categoria || state.categoria === VIDEOS_CATEGORY) meta.unshift(fantasia.categoriaNome);
     card.querySelector('.card-meta').textContent = meta.join(' · ');
     const originEl = card.querySelector('.card-origin');
     if (fantasia.sugestaoCategoria) {
@@ -708,8 +708,10 @@ function populateFilters() {
     createSegmentedControl(filterTipoContainer, tipos, 'Todas', 'tipo');
 }
 
+const VIDEOS_CATEGORY = '#videos';
+
 function populateSidebar() {
-    // Vitrine (destaques da loja) vem logo depois de "Todas"
+    // Vitrine (destaques da loja) vem logo depois de "Todas" e "Com vídeo"
     const isVitrine = cat => cat.toLowerCase() === 'vitrine';
     const categoriasUnicas = [...new Set(fantasias.map(f => f.categoriaNome).filter(Boolean))]
         .sort((a, b) => (isVitrine(b) - isVitrine(a)) || a.localeCompare(b, 'pt-BR'));
@@ -721,7 +723,7 @@ function populateSidebar() {
         button.type = 'button';
         button.className = 'cat-item';
         button.dataset.cat = key;
-        button.innerHTML = '<span class="cat-emoji" aria-hidden="true"></span><span class="cat-name"></span><span class="cat-count"></span>';
+        button.innerHTML = '<span class="cat-emoji" aria-hidden="true"></span><span class="cat-name"></span><span class="cat-videos" hidden></span><span class="cat-count"></span>';
         button.querySelector('.cat-emoji').textContent = emoji;
         button.querySelector('.cat-name').textContent = label;
         button.addEventListener('click', onClick);
@@ -731,6 +733,7 @@ function populateSidebar() {
     };
     addItem('#inicio', '🏠', 'Início', goHome);
     addItem('', '🎈', 'Todas', () => selectCategory(''));
+    addItem(VIDEOS_CATEGORY, '🎬', 'Com vídeo', () => selectCategory(VIDEOS_CATEGORY));
     categoriasUnicas.forEach(cat => addItem(cat, categoryEmoji(cat), cat, () => selectCategory(cat)));
     filterSidebarCategories();
 }
@@ -875,15 +878,23 @@ function reorderSidebar() {
 
 function updateSidebar(baseFiltered) {
     const catCounts = new Map();
+    const catVideoCounts = new Map();
+    let totalWithVideo = 0;
     baseFiltered.forEach(f => {
         catCounts.set(f.categoriaNome, (catCounts.get(f.categoriaNome) || 0) + 1);
+        if (hasMedia(f)) {
+            totalWithVideo++;
+            catVideoCounts.set(f.categoriaNome, (catVideoCounts.get(f.categoriaNome) || 0) + 1);
+        }
     });
 
     let activeEl = null;
     sidebarCategoryList.querySelectorAll('.cat-item').forEach(button => {
         const cat = button.dataset.cat;
+        const videoEl = button.querySelector('.cat-videos');
         if (cat === '#inicio') {
             button.querySelector('.cat-count').textContent = '';
+            if (videoEl) videoEl.hidden = true;
             if (state.view === 'home') {
                 button.setAttribute('aria-current', 'true');
                 activeEl = button;
@@ -892,8 +903,20 @@ function updateSidebar(baseFiltered) {
             }
             return;
         }
-        const count = cat === '' ? baseFiltered.length : (catCounts.get(cat) || 0);
+        const count = cat === ''
+            ? baseFiltered.length
+            : (cat === VIDEOS_CATEGORY ? totalWithVideo : (catCounts.get(cat) || 0));
         button.querySelector('.cat-count').textContent = numberFormat.format(count);
+        if (videoEl) {
+            const vCount = (cat && cat !== VIDEOS_CATEGORY) ? (catVideoCounts.get(cat) || 0) : 0;
+            if (vCount > 0) {
+                videoEl.innerHTML = `<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2.5 1.5v7L8.5 5z"/></svg><span>${numberFormat.format(vCount)}</span>`;
+                videoEl.title = `${numberFormat.format(vCount)} ${vCount === 1 ? 'fantasia com vídeo' : 'fantasias com vídeo'}`;
+                videoEl.hidden = false;
+            } else {
+                videoEl.hidden = true;
+            }
+        }
         const isActive = state.view === 'catalog' && !state.tema && cat === state.categoria;
         button.disabled = count === 0 && !isActive;
         if (isActive) {
@@ -1424,7 +1447,7 @@ function render({ history: historyMode = 'push' } = {}) {
     });
 
     const filtered = baseFiltered.filter(f =>
-        (!state.categoria || f.categoriaNome === state.categoria) &&
+        (!state.categoria || (state.categoria === VIDEOS_CATEGORY ? hasMedia(f) : f.categoriaNome === state.categoria)) &&
         (!season || fantasiaInSeason(f, season)));
 
     if (state.ordem === 'name') {
@@ -1477,6 +1500,7 @@ function render({ history: historyMode = 'push' } = {}) {
     } else {
         scheduleSearchTrack('', 0);
         if (season) pageTitle.textContent = `${season.title} ${season.emoji}`;
+        else if (state.categoria === VIDEOS_CATEGORY) pageTitle.textContent = 'Com vídeo 🎬';
         else if (state.categoria) pageTitle.textContent = `${state.categoria} ${categoryEmoji(state.categoria)}`;
         else pageTitle.textContent = 'Todas as fantasias';
     }

@@ -452,6 +452,31 @@ body.is-scrolled .topbar {
     white-space: nowrap;
 }
 
+.cat-videos {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: rgba(var(--tint-rgb), 0.09);
+    color: var(--tint);
+    font-size: 11px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.4;
+}
+
+.cat-videos[hidden] {
+    display: none;
+}
+
+.cat-videos svg {
+    width: 8px;
+    height: 8px;
+    fill: currentColor;
+}
+
 .cat-count {
     flex-shrink: 0;
     font-size: 12px;
@@ -2110,6 +2135,11 @@ body.is-scrolled .topbar {
 
     .cat-item[aria-current="true"] .cat-count {
         color: rgba(255, 255, 255, 0.6);
+    }
+
+    .cat-item[aria-current="true"] .cat-videos {
+        background: rgba(255, 255, 255, 0.2);
+        color: #fff;
     }
 
     .cat-item:disabled,
