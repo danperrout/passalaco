@@ -185,6 +185,28 @@ function trackEvent(eventName, props = {}) {
     }
 }
 
+let searchTrackTimer = null;
+let lastTrackedSearch = '';
+
+function scheduleSearchTrack(rawTerm, resultsCount) {
+    clearTimeout(searchTrackTimer);
+    const term = (rawTerm || '').trim();
+    const normalized = normalizeText(term);
+    if (normalized.length < 2) {
+        lastTrackedSearch = '';
+        return;
+    }
+    searchTrackTimer = setTimeout(() => {
+        if (normalized === lastTrackedSearch) return;
+        lastTrackedSearch = normalized;
+        trackEvent('catalogo_busca', {
+            termo: term,
+            termo_normalizado: normalized,
+            resultados: resultsCount
+        });
+    }, 1200);
+}
+
 function activeViewsPeriod() {
     if (state.ordem === 'views-month') return 'month';
     if (state.ordem === 'views-year') return 'year';
@@ -1369,10 +1391,15 @@ function render({ history: historyMode = 'push' } = {}) {
     if (transition) animateIn(cards, transition);
     noResultsMessage.hidden = totalFilteredItems > 0;
 
-    if (searchTerm) pageTitle.textContent = `Resultados para “${state.busca.trim()}”`;
-    else if (season) pageTitle.textContent = `${season.title} ${season.emoji}`;
-    else if (state.categoria) pageTitle.textContent = `${state.categoria} ${categoryEmoji(state.categoria)}`;
-    else pageTitle.textContent = 'Todas as fantasias';
+    if (searchTerm) {
+        pageTitle.textContent = `Resultados para “${state.busca.trim()}”`;
+        scheduleSearchTrack(state.busca, totalFilteredItems);
+    } else {
+        scheduleSearchTrack('', 0);
+        if (season) pageTitle.textContent = `${season.title} ${season.emoji}`;
+        else if (state.categoria) pageTitle.textContent = `${state.categoria} ${categoryEmoji(state.categoria)}`;
+        else pageTitle.textContent = 'Todas as fantasias';
+    }
     pageEyebrow.textContent = season ? 'Data comemorativa' : 'Aluguel de fantasias';
     catalogView.style.setProperty('--season-a', (season || VITRINE_SEASON).colors[0]);
     catalogView.style.setProperty('--season-b', (season || VITRINE_SEASON).colors[1]);
