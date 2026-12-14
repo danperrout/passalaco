@@ -44,16 +44,13 @@
         "Em um ambiente acolhedor e especial nossa equipe dedica-se a transformar sonhos em realidade e fantasias! Temos orgulho em fazer parte dos momentos especiais de vocês!"
     ],
     "cores": {
-        "destaque": "#d1262d",
-        "fundo": "#fff8f1",
+        "destaque": "#d91e26",
+        "fundo": "#fbf7f0",
         "faixa": [
-            "#e2231a",
-            "#ff9f1c",
-            "#f7c600",
-            "#2e9e3e",
-            "#1e88e5",
-            "#8338ec",
-            "#ff006e"
+            "#d91e26 0% 25%",
+            "#00aeef 25% 50%",
+            "#f5b400 50% 75%",
+            "#009846 75% 100%"
         ]
     },
     "categorias": {

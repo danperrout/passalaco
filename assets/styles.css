@@ -6,21 +6,24 @@
    ========================================================================== */
 
 :root {
-    --bg: #fff8f1;              /* creme quente, mais festivo que o cinza */
+    --bg: #fbf7f0;              /* marfim quente, inspirado na porcelana da máscara do logo */
     --surface: #ffffff;
-    --label: #1d1d1f;
-    --secondary: #6e6e73;
-    --tertiary: #86868b;
-    --separator: rgba(0, 0, 0, 0.1);
-    --fill: rgba(118, 118, 128, 0.12);
-    --fill-strong: rgba(118, 118, 128, 0.2);
-    --tint: #d1262d;            /* vermelho do logo */
-    --tint-rgb: 209, 38, 45;
-    --material: rgba(255, 248, 241, 0.76);
-    --brand-stripe: linear-gradient(90deg, #e2231a, #ff9f1c, #f7c600, #2e9e3e, #1e88e5, #8338ec, #ff006e);
+    --label: #1a1715;           /* preto quente alinhado ao "passa" */
+    --secondary: #5e564e;
+    --tertiary: #857b70;
+    --separator: rgba(60, 42, 24, 0.10);
+    --fill: #f2eae0;
+    --fill-strong: #e7ddd0;
+    --tint: #d91e26;            /* vermelho do laço */
+    --tint-rgb: 217, 30, 38;
+    --cyan: #008cc9;            /* azul ciano de "fantasias" */
+    --gold: #b8892e;            /* dourado veneziano da máscara */
+    --emerald: #008a43;         /* verde esmeralda do swash */
+    --material: rgba(255, 255, 255, 0.94);
+    --brand-stripe: linear-gradient(90deg, #d91e26 0% 25%, #00aeef 25% 50%, #f5b400 50% 75%, #009846 75% 100%);
 
-    --topbar-h: 60px;
-    --radius-card: 14px;
+    --topbar-h: 66px;
+    --radius-card: 16px;
     --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
 
     color-scheme: light;
@@ -108,27 +111,28 @@ a:hover {
     top: 0;
     z-index: 50;
     height: var(--topbar-h);
-    background: var(--material);
-    -webkit-backdrop-filter: saturate(180%) blur(20px);
-    backdrop-filter: saturate(180%) blur(20px);
-    border-bottom: 1px solid transparent;
-    transition: border-color 200ms ease;
+    background: rgba(255, 255, 255, 0.94);
+    -webkit-backdrop-filter: saturate(160%) blur(14px);
+    backdrop-filter: saturate(160%) blur(14px);
+    border-bottom: 1px solid rgba(60, 42, 24, 0.08);
+    transition: border-color 200ms ease, box-shadow 200ms ease;
 }
 
-/* Faixa com as cores do logo — assinatura festiva da marca */
+/* Faixa com as 4 cores reais do logo — assinatura festiva da marca */
 .topbar::before {
     content: "";
     position: absolute;
     top: 0;
     left: 0;
     right: 0;
-    height: 3px;
+    height: 4px;
     background: var(--brand-stripe);
 }
 
-/* Divisória só aparece quando há conteúdo passando por baixo */
+/* Divisória mais nítida quando há conteúdo passando por baixo */
 body.is-scrolled .topbar {
     border-bottom-color: var(--separator);
+    box-shadow: 0 2px 12px rgba(45, 28, 12, 0.05);
 }
 
 .topbar-inner {
@@ -149,9 +153,8 @@ body.is-scrolled .topbar {
 
 .brand img {
     display: block;
-    height: 40px;
+    height: 46px;
     width: auto;
-    mix-blend-mode: multiply; /* funde o fundo branco do logo com o material */
 }
 
 /* Campo de busca */
@@ -459,8 +462,8 @@ body.is-scrolled .topbar {
     gap: 3px;
     padding: 1px 6px;
     border-radius: 999px;
-    background: rgba(var(--tint-rgb), 0.09);
-    color: var(--tint);
+    background: rgba(0, 140, 201, 0.12);
+    color: #0077ad;
     font-size: 11px;
     font-weight: 600;
     font-variant-numeric: tabular-nums;
@@ -495,9 +498,10 @@ body.is-scrolled .topbar {
 }
 
 .cat-item[aria-current="true"] {
-    background: rgba(var(--tint-rgb), 0.1);
-    color: var(--tint);
+    background: rgba(var(--tint-rgb), 0.09);
+    color: #b8161d;
     font-weight: 600;
+    box-shadow: inset 3px 0 0 var(--tint);
 }
 
 .cat-item[aria-current="true"] .cat-count {
@@ -613,11 +617,15 @@ body.is-scrolled .topbar {
     flex-direction: column;
     min-width: 0;
     padding: 0;
-    border: 0;
-    background: none;
+    border: 1px solid rgba(60, 42, 24, 0.09);
+    border-radius: var(--radius-card);
+    background: var(--surface);
+    overflow: hidden;
     color: inherit;
     text-decoration: none;
     text-align: left;
+    box-shadow: 0 2px 10px rgba(45, 28, 12, 0.04);
+    transition: transform 120ms ease-out, box-shadow 260ms var(--ease-out), border-color 200ms ease;
     -webkit-tap-highlight-color: transparent;
     -webkit-user-select: none;
     user-select: none;
@@ -627,11 +635,8 @@ body.is-scrolled .topbar {
     position: relative;
     display: block;
     aspect-ratio: 3 / 4;
-    border-radius: var(--radius-card);
     overflow: hidden;
-    background: #e8e8ed;
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
-    transition: transform 100ms ease-out, box-shadow 300ms var(--ease-out);
+    background: var(--fill);
 }
 
 .card-media img {
@@ -663,8 +668,9 @@ body.is-scrolled .topbar {
 }
 
 @media (hover: hover) {
-    .card:hover .card-media {
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    .card:hover {
+        box-shadow: 0 12px 28px rgba(45, 28, 12, 0.10);
+        border-color: rgba(60, 42, 24, 0.16);
     }
 
     .card:hover .card-media img,
@@ -674,8 +680,8 @@ body.is-scrolled .topbar {
 }
 
 /* Feedback instantâneo no toque */
-.card:active .card-media {
-    transform: scale(0.97);
+.card:active {
+    transform: scale(0.98);
 }
 
 .card-id {
@@ -684,13 +690,13 @@ body.is-scrolled .topbar {
     left: 8px;
     padding: 2px 8px;
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.72);
-    -webkit-backdrop-filter: saturate(180%) blur(12px);
-    backdrop-filter: saturate(180%) blur(12px);
+    background: rgba(26, 23, 21, 0.80);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
     font-size: 11px;
-    font-weight: 600;
+    font-weight: 700;
     font-variant-numeric: tabular-nums;
-    color: var(--label);
+    color: #ffffff;
     letter-spacing: 0.01em;
 }
 
@@ -703,11 +709,12 @@ body.is-scrolled .topbar {
     gap: 4px;
     padding: 2px 8px;
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.72);
-    -webkit-backdrop-filter: saturate(180%) blur(12px);
-    backdrop-filter: saturate(180%) blur(12px);
+    background: rgba(255, 253, 249, 0.92);
+    border: 1px solid rgba(184, 137, 46, 0.24);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
     font-size: 11px;
-    font-weight: 600;
+    font-weight: 700;
     font-variant-numeric: tabular-nums;
     color: var(--label);
     letter-spacing: 0.01em;
@@ -716,23 +723,22 @@ body.is-scrolled .topbar {
 .card-views svg {
     width: 12px;
     height: 12px;
-    fill: currentColor;
-    opacity: 0.72;
+    fill: var(--gold);
 }
 
-/* Selo de vídeo no card */
+/* Selo de vídeo no card (azul ciano da marca) */
 .card-video {
     position: absolute;
     right: 8px;
     bottom: 8px;
-    width: 26px;
-    height: 26px;
+    width: 28px;
+    height: 28px;
     display: grid;
     place-items: center;
     border-radius: 50%;
-    background: rgba(0, 0, 0, 0.55);
-    -webkit-backdrop-filter: blur(12px);
-    backdrop-filter: blur(12px);
+    background: var(--cyan);
+    border: 1.5px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 3px 10px rgba(0, 140, 201, 0.34);
 }
 
 .card-video svg,
@@ -756,7 +762,7 @@ body.is-scrolled .topbar {
 
 .card-body {
     display: block;
-    padding: 10px 2px 0;
+    padding: 10px 12px 12px;
 }
 
 .card-title,
@@ -768,24 +774,27 @@ body.is-scrolled .topbar {
 }
 
 .card-title {
-    font-size: 15px;
-    font-weight: 600;
+    font-size: 14.5px;
+    font-weight: 700;
     letter-spacing: -0.01em;
     line-height: 1.3;
 }
 
 .card-meta {
-    margin-top: 1px;
-    font-size: 13px;
+    margin-top: 2px;
+    font-size: 12.5px;
     color: var(--secondary);
 }
 
 .card-origin {
-    display: block;
-    margin-top: 2px;
+    display: inline-block;
+    margin-top: 5px;
+    padding: 2px 7px;
+    border-radius: 6px;
+    background: var(--fill);
     font-size: 10.5px;
-    color: var(--tertiary);
-    opacity: 0.78;
+    font-weight: 600;
+    color: var(--secondary);
     letter-spacing: 0.01em;
 }
 
@@ -1347,7 +1356,7 @@ body.is-scrolled .topbar {
     color: color-mix(in srgb, var(--tile) 60%, #1d1d1f);
 }
 
-/* Convite para sortear */
+/* Convite para sortear (dourado veneziano da máscara) */
 .surprise {
     width: 100%;
     display: flex;
@@ -1355,11 +1364,11 @@ body.is-scrolled .topbar {
     gap: 16px;
     margin: 0 0 16px;
     padding: 20px 22px;
-    border: 2px dashed rgba(var(--tint-rgb), 0.35);
+    border: 2px dashed rgba(184, 137, 46, 0.45);
     border-radius: 24px;
-    background: #fff;
+    background: #fffdf9;
     text-align: left;
-    transition: transform 100ms ease-out;
+    transition: transform 100ms ease-out, border-color 180ms ease;
 }
 
 .surprise:active {
@@ -1962,7 +1971,7 @@ body.is-scrolled .topbar {
     margin-bottom: 0;
 }
 
-/* Ação principal da ficha: reservar pelo WhatsApp da loja */
+/* Ação principal da ficha: reservar pelo WhatsApp da loja (verde esmeralda do logo, contraste AA) */
 .whatsapp-cta {
     display: flex;
     align-items: center;
@@ -1972,13 +1981,13 @@ body.is-scrolled .topbar {
     margin: 0 0 20px;
     padding: 0 20px;
     border-radius: 14px;
-    background: #25d366;
+    background: var(--emerald);
     color: #fff;
     font-size: 17px;
-    font-weight: 600;
+    font-weight: 700;
     letter-spacing: -0.01em;
     text-decoration: none;
-    box-shadow: 0 4px 14px rgba(37, 211, 102, 0.3);
+    box-shadow: 0 6px 18px rgba(0, 138, 67, 0.28);
     transition: transform 100ms ease-out, background-color 150ms ease;
 }
 
@@ -1995,13 +2004,13 @@ body.is-scrolled .topbar {
 
 @media (hover: hover) {
     .whatsapp-cta:hover {
-        background: #1ebe5b;
+        background: #007237;
     }
 }
 
 .whatsapp-cta:active {
     transform: scale(0.97);
-    background: #1ebe5b;
+    background: #007237;
 }
 
 .sheet-root[data-mode="sheet"] .whatsapp-cta {
@@ -2065,33 +2074,62 @@ body.is-scrolled .topbar {
         width: auto;
     }
 
-    /* Categorias viram uma fileira de chips rolável, presa abaixo da barra */
+    /* Categorias viram uma fileira de chips rolável + lupa compacta, presa abaixo da barra */
     .sidebar {
         top: var(--topbar-h);
         z-index: 40;
         width: auto;
         max-height: none;
         overflow: visible;
-        padding: 0 0 10px;
-        background: var(--material);
-        -webkit-backdrop-filter: saturate(180%) blur(20px);
-        backdrop-filter: saturate(180%) blur(20px);
-        border-bottom: 1px solid transparent;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 12px 10px;
+        background: rgba(255, 255, 255, 0.94);
+        -webkit-backdrop-filter: saturate(160%) blur(14px);
+        backdrop-filter: saturate(160%) blur(14px);
+        border-bottom: 1px solid rgba(60, 42, 24, 0.08);
         transition: border-color 200ms ease;
     }
 
     body.is-scrolled .topbar {
         border-bottom-color: transparent;
+        box-shadow: none;
     }
 
     body.is-scrolled .sidebar {
         border-bottom-color: var(--separator);
     }
 
-    .sidebar-head,
-    .sidebar-search,
+    .sidebar-head {
+        margin: 0;
+        padding: 0;
+        flex-shrink: 0;
+    }
+
+    .sidebar-search-btn {
+        width: 34px;
+        height: 34px;
+        border-radius: 999px;
+        background: var(--fill);
+        color: var(--secondary);
+    }
+
+    .sidebar-search {
+        flex-basis: 100%;
+        order: -1;
+        margin: 0 0 4px;
+    }
+
+    .sidebar-search input {
+        height: 36px;
+        font-size: 16px; /* evita zoom automático no iOS */
+    }
+
     .sidebar-empty {
-        display: none;
+        flex-basis: 100%;
+        margin: 2px 4px 0;
     }
 
     .sidebar-title {
@@ -2103,10 +2141,12 @@ body.is-scrolled .topbar {
     }
 
     .cat-list {
+        flex: 1;
+        min-width: 0;
         display: flex;
         gap: 8px;
         overflow-x: auto;
-        padding: 2px 16px;
+        padding: 2px 4px;
         scrollbar-width: none;
         overscroll-behavior-x: contain;
     }
@@ -2131,6 +2171,7 @@ body.is-scrolled .topbar {
     .cat-item[aria-current="true"] {
         background: var(--label);
         color: var(--surface);
+        box-shadow: none;
     }
 
     .cat-item[aria-current="true"] .cat-count {
@@ -2172,12 +2213,16 @@ body.is-scrolled .topbar {
 }
 
 @media (max-width: 599px) {
+    :root {
+        --topbar-h: 58px;
+    }
+
     .topbar-inner {
         gap: 10px;
     }
 
     .brand img {
-        height: 30px;
+        height: 36px;
     }
 
     .search input {

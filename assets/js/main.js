@@ -785,6 +785,9 @@ function setCategorySearchOpen(open) {
 }
 
 function selectCategory(cat) {
+    if (stackedLayout.matches && categorySearchBox && !categorySearchBox.hidden) {
+        setCategorySearchOpen(false);
+    }
     if (state.view === 'catalog' && state.categoria === cat && !state.tema) return;
     state.view = 'catalog';
     state.categoria = cat;
