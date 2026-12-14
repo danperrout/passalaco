@@ -172,6 +172,7 @@ function categoryEmoji(cat) {
 let analises = {};
 let videos = {}; // videos.json: código da fantasia → links do Instagram/Facebook
 let ranking = { atualizadoEm: null, fantasias: {} }; // output/ranking.json: visualizações reais (PostHog)
+let categoriasSugeridas = {}; // output/categorias_sugeridas.json: sugestão de categoria para itens originalmente em "Outras"
 const searchTextById = new Map(); // nome + análise, normalizados
 const themeTextById = new Map();  // só o tema descrito, normalizado
 
@@ -476,12 +477,23 @@ async function fetchRanking() {
     }
 }
 
+async function fetchCategoriasSugeridas() {
+    try {
+        const response = await fetch('output/categorias_sugeridas.json');
+        if (!response.ok) throw new Error(`Erro HTTP: ${response.status}`);
+        return await response.json();
+    } catch (error) {
+        return {};
+    }
+}
+
 async function fetchFantasias() {
     renderSkeleton();
     // A análise chega em paralelo; se demorar, a página abre sem ela e a incorpora depois
     const analisesPromise = fetchAnalises();
     const videosPromise = fetchVideos();
     const rankingPromise = fetchRanking();
+    const sugestoesPromise = fetchCategoriasSugeridas();
     try {
         const response = await fetch('output/fantasias.json');
         if (!response.ok) {
@@ -496,7 +508,16 @@ async function fetchFantasias() {
             document.getElementById('catalogoAtualizadoEm').textContent = `Catálogo atualizado em ${formatted}`;
         }
         fantasias = await response.json();
-        fantasias.forEach(f => { f.categoriaNome = fixCategory(f.categoriaNome); });
+        categoriasSugeridas = await sugestoesPromise;
+        fantasias.forEach(f => {
+            f.categoriaNome = fixCategory(f.categoriaNome);
+            f.categoriaOriginal = f.categoriaNome;
+            const sug = categoriasSugeridas[String(f._id)];
+            if (f.categoriaOriginal === 'Outras' && sug && sug !== 'Outras') {
+                f.sugestaoCategoria = fixCategory(sug);
+                f.categoriaNome = f.sugestaoCategoria;
+            }
+        });
     } catch (error) {
         console.warn('Falha ao carregar fantasias do arquivo JSON, usando dados de fallback:', error);
         fantasias = fallbackFantasias;
@@ -533,6 +554,7 @@ function createCostumeCard(fantasia) {
         <span class="card-body">
             <span class="card-title"></span>
             <span class="card-meta"></span>
+            <span class="card-origin" hidden></span>
         </span>`;
 
     const img = card.querySelector('img');
@@ -578,6 +600,12 @@ function createCostumeCard(fantasia) {
     const meta = [displayValue(fantasia.sexo), displayValue(fantasia.tipo)];
     if (!state.categoria) meta.unshift(fantasia.categoriaNome);
     card.querySelector('.card-meta').textContent = meta.join(' · ');
+    const originEl = card.querySelector('.card-origin');
+    if (fantasia.sugestaoCategoria) {
+        originEl.textContent = 'orig. Outras';
+        originEl.title = 'Classificada automaticamente; categoria original na loja: Outras';
+        originEl.hidden = false;
+    }
     card.setAttribute('aria-label', `${name}, código ${fantasia._id}`);
 
     img.onload = () => {
@@ -1964,7 +1992,9 @@ function fillSheet(fantasia) {
     modalImage.alt = name;
     sheetMedia.style.setProperty('--media-image', `url("${fantasia.imgUrl}")`);
 
-    modalCategoria.textContent = fantasia.categoriaNome;
+    modalCategoria.textContent = fantasia.sugestaoCategoria
+        ? `${fantasia.categoriaNome} · originalmente em Outras`
+        : fantasia.categoriaNome;
     modalName.textContent = name;
     renderVideos(fantasia);
     whatsappButton.hidden = !LOJA.whatsapp;

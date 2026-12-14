@@ -664,6 +664,15 @@ body.is-scrolled .topbar {
     color: var(--secondary);
 }
 
+.card-origin {
+    display: block;
+    margin-top: 2px;
+    font-size: 10.5px;
+    color: var(--tertiary);
+    opacity: 0.78;
+    letter-spacing: 0.01em;
+}
+
 /* Esqueleto enquanto o catálogo carrega */
 .card.skeleton .card-media {
     background: #e8e8ed;
