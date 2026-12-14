@@ -117,55 +117,7 @@ const fallbackFantasias = [ // Seus dados de fallback
     { "nome": "Abelha", "_id": 6675, "img": 6675, "imgUrl": "https://www.passalaco.com.br/img/6675.jpg", "categoria": 0, "categoriaNome": "Outras", "sexo": "Feminina", "tipo": "Infantil", "criadoEm": "2025-05-22 11:40:13" }
 ];
 
-const costumeViewDataKey = 'costumeViewData';
-const costumeImageClickDataKey = 'costumeImageClickData';
-const storageCache = new Map();
-const storageFlushTimers = new Map();
-
-function loadStorageStore(key) {
-    if (storageCache.has(key)) return storageCache.get(key);
-    let dataStore = {};
-    try {
-        dataStore = JSON.parse(localStorage.getItem(key)) || {};
-    } catch (e) {
-        dataStore = {};
-    }
-    storageCache.set(key, dataStore);
-    return dataStore;
-}
-
-function scheduleStorageFlush(key) {
-    if (storageFlushTimers.has(key)) return;
-    storageFlushTimers.set(key, setTimeout(() => {
-        storageFlushTimers.delete(key);
-        try {
-            localStorage.setItem(key, JSON.stringify(storageCache.get(key) || {}));
-        } catch (e) {
-            // armazenamento cheio ou bloqueado: segue sem contar
-        }
-    }, 500));
-}
-
-function getCostumeDataFromStorage(key, costumeId) {
-    const dataStore = loadStorageStore(key);
-    return dataStore[costumeId] || { count: 0, lastEventTime: 0 };
-}
-
-function handleCostumeEvent(key, costumeId) {
-    const dataStore = loadStorageStore(key);
-    const oneMinuteInMillis = 1 * 60 * 1000;
-    const currentTime = Date.now();
-
-    const entry = dataStore[costumeId] || { count: 0, lastEventTime: 0 };
-    let currentCount = entry.count;
-
-    if (currentTime - entry.lastEventTime > oneMinuteInMillis) {
-        currentCount = entry.count + 1;
-        dataStore[costumeId] = { count: currentCount, lastEventTime: currentTime };
-        scheduleStorageFlush(key);
-    }
-    return currentCount;
-}
+// Visualizações e cliques vêm 100% de output/ranking.json (PostHog + histórico base)
 
 // --- Formatação ---
 
@@ -241,11 +193,15 @@ function activeViewsPeriod() {
 
 function getRankingViews(costumeId, period = 'all') {
     const entry = ranking.fantasias && ranking.fantasias[costumeId];
-    const localCount = getCostumeDataFromStorage(costumeViewDataKey, costumeId).count;
-    if (!entry) return period === 'all' ? localCount : 0;
+    if (!entry) return 0;
     if (period === 'month') return entry.m || 0;
     if (period === 'year') return entry.a || 0;
-    return Math.max(entry.t || 0, localCount);
+    return entry.t || 0;
+}
+
+function getRankingClicks(costumeId) {
+    const entry = ranking.fantasias && ranking.fantasias[costumeId];
+    return entry ? (entry.c || 0) : 0;
 }
 
 function indexSearchText() {
@@ -604,11 +560,9 @@ function createCostumeCard(fantasia) {
 
     img.onload = () => {
         img.classList.add('loaded');
-        handleCostumeEvent(costumeViewDataKey, fantasia._id);
     };
     img.onerror = () => {
-        img.hidden = true;
-        placeholder.hidden = false;
+        card.remove();
     };
 
     card.addEventListener('click', event => {
@@ -1964,8 +1918,8 @@ window.addEventListener('message', event => {
 
 function fillSheet(fantasia) {
     const name = displayName(fantasia);
-    const viewInfo = getCostumeDataFromStorage(costumeViewDataKey, fantasia._id);
-    const clickCount = handleCostumeEvent(costumeImageClickDataKey, fantasia._id);
+    const totalViews = getRankingViews(fantasia._id, 'all');
+    const clickCount = getRankingClicks(fantasia._id);
 
     modalImage.classList.remove('loaded');
     modalImage.hidden = false;
@@ -1992,9 +1946,8 @@ function fillSheet(fantasia) {
     modalSexo.textContent = displayValue(fantasia.sexo);
     modalTipo.textContent = displayValue(fantasia.tipo);
     fillSheetAnalysis(analises[fantasia._id]);
-    const totalViews = Math.max(getRankingViews(fantasia._id, 'all'), viewInfo.count);
     modalViewCount.textContent = `${numberFormat.format(totalViews)} ${totalViews === 1 ? 'visualização' : 'visualizações'}`;
-    modalClickCount.textContent = `${numberFormat.format(clickCount)} ${clickCount === 1 ? 'clique na foto' : 'cliques na foto'}`;
+    modalClickCount.textContent = `${numberFormat.format(clickCount)} ${clickCount === 1 ? 'clique' : 'cliques'}`;
     trackEvent('fantasia_vista', {
         fantasia_id: String(fantasia._id),
         fantasia_nome: name,

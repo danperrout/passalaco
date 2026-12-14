@@ -1,8 +1,8 @@
-"""Atualiza output/ranking.json com as visualizações reais das fantasias via Endpoint do PostHog.
+"""Atualiza output/ranking.json somando o histórico base (data/ranking_base.json) com o PostHog.
 
 Usa POSTHOG_API_KEY (Personal API Key do PostHog com permissão de leitura em Endpoints,
 via variável de ambiente ou arquivo .env na raiz).
-Se POSTHOG_API_KEY não estiver configurada, avisa e termina sem erro.
+Se POSTHOG_API_KEY não estiver configurada, ainda grava o histórico base sem erro.
 
 Uso: python scripts/atualizar_ranking.py
 """
@@ -14,6 +14,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE_PATH = os.path.join(ROOT, "data", "ranking_base.json")
 OUTPUT_PATH = os.path.join(ROOT, "output", "ranking.json")
 POSTHOG_HOST = os.environ.get("POSTHOG_HOST", "https://us.posthog.com").rstrip("/")
 POSTHOG_PROJECT_ID = os.environ.get("POSTHOG_PROJECT_ID", "569908").strip()
@@ -39,6 +40,14 @@ def carregar_posthog_key():
     return ""
 
 
+def carregar_base():
+    if not os.path.exists(BASE_PATH):
+        return {}, None
+    with open(BASE_PATH, encoding="utf-8") as f:
+        data = json.load(f)
+    return data.get("fantasias") or {}, data.get("data")
+
+
 def buscar_ranking(api_key):
     url = f"{POSTHOG_HOST}/api/projects/{POSTHOG_PROJECT_ID}/endpoints/{POSTHOG_ENDPOINT}/run?version={POSTHOG_ENDPOINT_VERSION}"
     req = urllib.request.Request(
@@ -56,39 +65,59 @@ def buscar_ranking(api_key):
 
 
 def main():
+    base_fantasias, base_data = carregar_base()
+    agora = datetime.now(timezone.utc)
+    # Soma a base no acumulado anual enquanto estiver dentro de 365 dias da importação
+    incluir_base_no_ano = False
+    if base_data:
+        try:
+            dt_base = datetime.strptime(base_data, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+            incluir_base_no_ano = (agora - dt_base).days <= 365
+        except ValueError:
+            incluir_base_no_ano = False
+
+    posthog_rows = {}
     api_key = carregar_posthog_key()
     if not api_key:
-        print("Aviso: POSTHOG_API_KEY não configurada; atualização do ranking pulada")
-        return 0
+        print("Aviso: POSTHOG_API_KEY não configurada; usando apenas histórico base em data/ranking_base.json")
+    else:
+        try:
+            body = buscar_ranking(api_key)
+            for row in body.get("results") or []:
+                if not row or len(row) < 4:
+                    continue
+                fid = str(row[0]).strip()
+                if not fid:
+                    continue
+                posthog_rows[fid] = (int(row[1] or 0), int(row[2] or 0), int(row[3] or 0))
+        except urllib.error.HTTPError as e:
+            detalhe = e.read().decode("utf-8", errors="replace")[:300]
+            print(f"Aviso: falha ao consultar PostHog ({e.code}): {detalhe}")
+        except OSError as e:
+            print(f"Aviso: erro de rede ao consultar PostHog ({e})")
 
-    try:
-        body = buscar_ranking(api_key)
-    except urllib.error.HTTPError as e:
-        detalhe = e.read().decode("utf-8", errors="replace")[:300]
-        print(f"Aviso: falha ao consultar PostHog ({e.code}): {detalhe}")
-        return 0
-    except OSError as e:
-        print(f"Aviso: erro de rede ao consultar PostHog ({e})")
-        return 0
+    todos_ids = sorted(
+        set(base_fantasias.keys()) | set(posthog_rows.keys()),
+        key=lambda x: (int(x) if x.isdigit() else 0, x),
+    )
 
-    rows = body.get("results") or []
-    fantasias = {}
-    for row in rows:
-        if not row or len(row) < 4:
-            continue
-        fid = str(row[0]).strip()
-        if not fid:
-            continue
-        fantasias[fid] = {
-            "m": int(row[1] or 0),
-            "a": int(row[2] or 0),
-            "t": int(row[3] or 0),
-        }
+    ordered = {}
+    for fid in todos_ids:
+        b = base_fantasias.get(fid) or {}
+        base_v = int(b.get("v") or 0)
+        base_c = int(b.get("c") or 0)
+        ph_m, ph_a, ph_t = posthog_rows.get(fid, (0, 0, 0))
 
-    # Mantém ordem determinística por ID para evitar diffs desnecessários no git
-    ordered = {k: fantasias[k] for k in sorted(fantasias, key=lambda x: (int(x) if x.isdigit() else 0, x))}
+        m = ph_m
+        a = ph_a + (base_v if incluir_base_no_ano else 0)
+        t = ph_t + base_v
+        c = ph_t + base_c
+
+        if m or a or t or c:
+            ordered[fid] = {"m": m, "a": a, "t": t, "c": c}
+
     payload = {
-        "atualizadoEm": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "atualizadoEm": agora.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "fantasias": ordered,
     }
 
@@ -97,7 +126,7 @@ def main():
         json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
         f.write("\n")
 
-    print(f"Ranking atualizado em output/ranking.json ({len(ordered)} fantasias com visualizações)")
+    print(f"Ranking atualizado em output/ranking.json ({len(ordered)} fantasias; {len(posthog_rows)} do PostHog)")
     return len(ordered)
 
 
