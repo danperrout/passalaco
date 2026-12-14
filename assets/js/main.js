@@ -207,8 +207,28 @@ function categoryEmoji(cat) {
 
 let analises = {};
 let videos = {}; // videos.json: código da fantasia → links do Instagram/Facebook
+let ranking = { atualizadoEm: null, fantasias: {} }; // output/ranking.json: visualizações reais (PostHog)
 const searchTextById = new Map(); // nome + análise, normalizados
 const themeTextById = new Map();  // só o tema descrito, normalizado
+
+function trackEvent(eventName, props = {}) {
+    try {
+        if (window.posthog && typeof window.posthog.capture === 'function') {
+            window.posthog.capture(eventName, props);
+        }
+    } catch (e) {
+        // analytics indisponível ou bloqueado: ignora sem afetar a navegação
+    }
+}
+
+function getRankingViews(costumeId, period = 'all') {
+    const entry = ranking.fantasias && ranking.fantasias[String(costumeId)];
+    const localCount = getCostumeDataFromStorage(costumeViewDataKey, costumeId).count;
+    if (!entry) return localCount;
+    if (period === 'month') return entry.m || 0;
+    if (period === 'year') return entry.a || 0;
+    return entry.t || localCount;
+}
 
 function indexSearchText() {
     searchTextById.clear();
@@ -445,11 +465,27 @@ async function fetchVideos() {
     }
 }
 
+async function fetchRanking() {
+    try {
+        const response = await fetch('output/ranking.json');
+        if (!response.ok) throw new Error(`Erro HTTP: ${response.status}`);
+        const data = await response.json();
+        return {
+            atualizadoEm: data.atualizadoEm || null,
+            fantasias: data.fantasias || {}
+        };
+    } catch (error) {
+        console.warn('Ranking indisponível; usando contagem local:', error);
+        return { atualizadoEm: null, fantasias: {} };
+    }
+}
+
 async function fetchFantasias() {
     renderSkeleton();
     // A análise chega em paralelo; se demorar, a página abre sem ela e a incorpora depois
     const analisesPromise = fetchAnalises();
     const videosPromise = fetchVideos();
+    const rankingPromise = fetchRanking();
     try {
         const response = await fetch('output/fantasias.json');
         if (!response.ok) {
@@ -470,6 +506,7 @@ async function fetchFantasias() {
         fantasias = fallbackFantasias;
     }
     videos = await videosPromise;
+    ranking = await rankingPromise;
     const timeout = new Promise(resolve => setTimeout(() => resolve(null), 2000));
     const early = await Promise.race([analisesPromise, timeout]);
     if (early) analises = early;
@@ -896,7 +933,7 @@ function getFiltersFromURL() {
         tipo: (params.get('tipo') || '').split(',')[0],
         busca: params.get('busca') || '',
         pagina: parseInt(params.get('pagina'), 10) || 1,
-        ordem: params.get('ordem') || 'default',
+        ordem: params.get('ordem') === 'views' ? 'views-all' : (params.get('ordem') || 'default'),
         dir: params.get('dir') || 'asc',
         fantasia: params.get('fantasia') || (window.location.pathname.match(/\/f\/(\d+)[^/]*\/?(?:index\.html)?$/) || [])[1] || ''
     };
@@ -1316,10 +1353,11 @@ function render({ history: historyMode = 'push' } = {}) {
             const cmp = nameA.localeCompare(nameB, 'pt-BR');
             return state.dir === 'asc' ? cmp : -cmp;
         });
-    } else if (state.ordem === 'views') {
+    } else if (state.ordem === 'views' || state.ordem.startsWith('views-')) {
+        const period = state.ordem === 'views-month' ? 'month' : (state.ordem === 'views-year' ? 'year' : 'all');
         filtered.sort((a, b) =>
-            getCostumeDataFromStorage(costumeViewDataKey, b._id).count -
-            getCostumeDataFromStorage(costumeViewDataKey, a._id).count);
+            getRankingViews(b._id, period) - getRankingViews(a._id, period) ||
+            getRankingViews(b._id, 'all') - getRankingViews(a._id, 'all'));
     } else if (searchTerm) {
         // Com vídeo ou post, nome que contém a busca conta como resultado exato (vem antes)
         const rank = f => {
@@ -1923,8 +1961,16 @@ function fillSheet(fantasia) {
     modalSexo.textContent = displayValue(fantasia.sexo);
     modalTipo.textContent = displayValue(fantasia.tipo);
     fillSheetAnalysis(analises[fantasia._id]);
-    modalViewCount.textContent = `${numberFormat.format(viewInfo.count)} ${viewInfo.count === 1 ? 'visualização' : 'visualizações'}`;
+    const totalViews = Math.max(getRankingViews(fantasia._id, 'all'), viewInfo.count);
+    modalViewCount.textContent = `${numberFormat.format(totalViews)} ${totalViews === 1 ? 'visualização' : 'visualizações'}`;
     modalClickCount.textContent = `${numberFormat.format(clickCount)} ${clickCount === 1 ? 'clique na foto' : 'cliques na foto'}`;
+    trackEvent('fantasia_vista', {
+        fantasia_id: String(fantasia._id),
+        fantasia_nome: name,
+        categoria: fantasia.categoriaNome,
+        sexo: fantasia.sexo,
+        tipo: fantasia.tipo
+    });
 }
 
 // A folha tem endereço próprio: abrir cria uma entrada no histórico, e o
@@ -2510,9 +2556,14 @@ function initializeApp() {
     });
 
     sortSelect.addEventListener('change', () => {
-        const [ordem, dir] = sortSelect.value.split('-');
-        state.ordem = ordem;
-        state.dir = dir || 'asc';
+        if (sortSelect.value.startsWith('name-')) {
+            const [ordem, dir] = sortSelect.value.split('-');
+            state.ordem = ordem;
+            state.dir = dir || 'asc';
+        } else {
+            state.ordem = sortSelect.value;
+            state.dir = 'asc';
+        }
         state.pagina = 1;
         render();
     });
@@ -2520,9 +2571,40 @@ function initializeApp() {
     clearFiltersButton.addEventListener('click', () => { resetAllFilterStates({ keepCategory: true }); render(); });
     emptyClearButton.addEventListener('click', () => { resetAllFilterStates(); render(); });
 
-    randomSearchButton.addEventListener('click', () => openRandomCostume(randomSearchButton));
-    sheetAnotherButton.addEventListener('click', () => openRandomCostume(null));
-    sheetShareButton.addEventListener('click', shareCurrentCostume);
+    randomSearchButton.addEventListener('click', () => {
+        trackEvent('fantasia_sortear_click', { origem: 'topbar' });
+        openRandomCostume(randomSearchButton);
+    });
+    sheetAnotherButton.addEventListener('click', () => {
+        trackEvent('fantasia_sortear_click', { origem: 'sheet' });
+        openRandomCostume(null);
+    });
+    sheetShareButton.addEventListener('click', () => {
+        if (sheetFantasia) {
+            trackEvent('fantasia_share_click', {
+                fantasia_id: String(sheetFantasia._id),
+                fantasia_nome: displayName(sheetFantasia)
+            });
+        }
+        shareCurrentCostume();
+    });
+    whatsappButton.addEventListener('click', () => {
+        if (sheetFantasia) {
+            trackEvent('fantasia_whatsapp_click', {
+                fantasia_id: String(sheetFantasia._id),
+                fantasia_nome: displayName(sheetFantasia),
+                categoria: sheetFantasia.categoriaNome
+            });
+        }
+    });
+    zoomButton.addEventListener('click', () => {
+        if (sheetFantasia) {
+            trackEvent('fantasia_zoom_click', {
+                fantasia_id: String(sheetFantasia._id),
+                fantasia_nome: displayName(sheetFantasia)
+            });
+        }
+    });
     videoJumpButton.addEventListener('click', () => goToSlide(0));
     mediaPrev.addEventListener('click', () => goToSlide(mediaIndex - 1));
     mediaNext.addEventListener('click', () => goToSlide(mediaIndex + 1));
