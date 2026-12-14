@@ -76,8 +76,10 @@ Cada script também roda sozinho. Só Python 3, sem dependências.
 Cada fantasia pode ter uma descrição gerada por IA a partir da foto (cores, peças, material,
 modelagem e tema), em `data/analise/<id>_analise.json`. O `scripts/analisar.py` gera as que faltam com o
 modelo `gemma4:31b-cloud` (constante `MODELO` no script), pelo [Ollama](https://ollama.com) rodando no
-computador e logado na conta (`ollama signin`). Se o Ollama não estiver rodando, ele avisa e pula: as
-que faltarem ficam para a próxima vez. Fantasias sem foto no site da loja ficam sem análise.
+computador e logado na conta (`ollama signin`). Se o Ollama não estiver rodando ou falhar, ele usa
+automaticamente o [OpenRouter](https://openrouter.ai) com o roteador `openrouter/free` (lendo
+`OPENROUTER_API_KEY` do ambiente ou do arquivo `.env` na raiz). Se nenhum dos dois estiver disponível,
+ele avisa e pula: as que faltarem ficam para a próxima vez. Fantasias sem foto no site da loja ficam sem análise.
 
 O `scripts/build_analises.py` junta as análises das fantasias que estão no catálogo em
 `output/analises.json`. As das que saíram ficam guardadas em `data/analise/` para quando voltarem.
