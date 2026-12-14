@@ -57,6 +57,11 @@ function whatsappLink(fantasia) {
 // Elementos DOM principais
 const costumeContainer = document.getElementById('costumeContainer');
 const sidebarCategoryList = document.getElementById('sidebarCategoryList');
+const categorySearchToggle = document.getElementById('categorySearchToggle');
+const categorySearchBox = document.getElementById('categorySearchBox');
+const categorySearchInput = document.getElementById('categorySearchInput');
+const categorySearchClear = document.getElementById('categorySearchClear');
+const categorySearchEmpty = document.getElementById('categorySearchEmpty');
 const filterSexoContainer = document.getElementById('filterSexo');
 const filterTipoContainer = document.getElementById('filterTipo');
 const sortSelect = document.getElementById('sortSelect');
@@ -727,6 +732,53 @@ function populateSidebar() {
     addItem('#inicio', '🏠', 'Início', goHome);
     addItem('', '🎈', 'Todas', () => selectCategory(''));
     categoriasUnicas.forEach(cat => addItem(cat, categoryEmoji(cat), cat, () => selectCategory(cat)));
+    filterSidebarCategories();
+}
+
+function categoryMatchesQuery(label, query) {
+    const q = normalizeText(query);
+    if (!q) return true;
+    const normLabel = normalizeText(label);
+    if (normLabel.includes(q)) return true;
+    // Busca fuzzy: aceita erros de digitação, acentos faltando e sons parecidos
+    const score = getSimilarityScore(label, query);
+    return score >= 52;
+}
+
+function filterSidebarCategories() {
+    if (!categorySearchInput) return;
+    const raw = categorySearchInput.value.trim();
+    let visibleCount = 0;
+    sidebarCategoryList.querySelectorAll('li').forEach(li => {
+        const btn = li.querySelector('.cat-item');
+        const key = btn.dataset.cat;
+        const label = btn.querySelector('.cat-name').textContent;
+        if (!raw) {
+            li.hidden = false;
+            visibleCount++;
+            return;
+        }
+        // Durante a busca, esconde "Início" e "Todas" a menos que o usuário digite algo parecido
+        const matched = (key === '#inicio' || key === '')
+            ? normalizeText(label).includes(normalizeText(raw))
+            : categoryMatchesQuery(label, raw);
+        li.hidden = !matched;
+        if (matched) visibleCount++;
+    });
+    if (categorySearchEmpty) categorySearchEmpty.hidden = !raw || visibleCount > 0;
+}
+
+function setCategorySearchOpen(open) {
+    if (!categorySearchBox || !categorySearchToggle) return;
+    categorySearchBox.hidden = !open;
+    categorySearchToggle.setAttribute('aria-expanded', String(open));
+    if (open) {
+        categorySearchInput.focus();
+        categorySearchInput.select();
+    } else {
+        categorySearchInput.value = '';
+        filterSidebarCategories();
+    }
 }
 
 function selectCategory(cat) {
@@ -2609,6 +2661,36 @@ function initializeApp() {
         render();
     });
 
+    if (categorySearchToggle && categorySearchInput && categorySearchClear) {
+        categorySearchToggle.addEventListener('click', () => {
+            setCategorySearchOpen(categorySearchBox.hidden);
+        });
+        categorySearchInput.addEventListener('input', filterSidebarCategories);
+        categorySearchInput.addEventListener('keydown', event => {
+            if (event.key === 'Escape') {
+                event.stopPropagation();
+                setCategorySearchOpen(false);
+                categorySearchToggle.focus();
+            } else if (event.key === 'Enter') {
+                const firstVisible = sidebarCategoryList.querySelector('li:not([hidden]) .cat-item');
+                if (firstVisible) {
+                    event.preventDefault();
+                    firstVisible.click();
+                }
+            }
+        });
+        categorySearchClear.addEventListener('click', () => {
+            if (categorySearchInput.value) {
+                categorySearchInput.value = '';
+                filterSidebarCategories();
+                categorySearchInput.focus();
+            } else {
+                setCategorySearchOpen(false);
+                categorySearchToggle.focus();
+            }
+        });
+    }
+
     clearFiltersButton.addEventListener('click', () => { resetAllFilterStates({ keepCategory: true }); render(); });
     emptyClearButton.addEventListener('click', () => { resetAllFilterStates(); render(); });
 
@@ -2661,7 +2743,7 @@ function initializeApp() {
         else if (event.key === 'Escape' && sheetIsOpen) closeCostumeSheet();
         trapFocus(event);
         // "/" leva direto à busca
-        if (event.key === '/' && document.activeElement !== searchNomeInput && costumeModal.hidden) {
+        if (event.key === '/' && document.activeElement !== searchNomeInput && document.activeElement !== categorySearchInput && costumeModal.hidden) {
             event.preventDefault();
             searchNomeInput.focus();
             searchNomeInput.select();

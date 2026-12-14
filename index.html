@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <link rel="stylesheet" href="assets/styles.css?v=8d957afc78">
+    <link rel="stylesheet" href="assets/styles.css?v=05a670ad87">
     <!-- loja:cabecalho (gerado por scripts/build_site.py a partir de loja.json) -->
     <meta name="theme-color" content="#fff8f1">
     <title>Passa Laço Fantasias — Aluguel de fantasias</title>
@@ -69,8 +69,29 @@
 
     <div class="layout">
         <nav id="categorySidebar" class="sidebar" aria-label="Categorias">
-            <h2 class="sidebar-title">Categorias</h2>
+            <div class="sidebar-head">
+                <h2 class="sidebar-title">Categorias</h2>
+                <button type="button" id="categorySearchToggle" class="sidebar-search-btn" aria-label="Buscar categoria" aria-expanded="false" aria-controls="categorySearchBox" title="Buscar categoria">
+                    <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M8.5 3a5.5 5.5 0 0 1 4.38 8.83l3.65 3.64a.75.75 0 1 1-1.06 1.06l-3.64-3.65A5.5 5.5 0 1 1 8.5 3Zm0 1.5a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z" />
+                    </svg>
+                </button>
+            </div>
+            <label id="categorySearchBox" class="sidebar-search" for="categorySearchInput" hidden>
+                <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M8.5 3a5.5 5.5 0 0 1 4.38 8.83l3.65 3.64a.75.75 0 1 1-1.06 1.06l-3.64-3.65A5.5 5.5 0 1 1 8.5 3Zm0 1.5a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z" />
+                </svg>
+                <span class="sr-only">Buscar categoria</span>
+                <input type="search" id="categorySearchInput" placeholder="Buscar categoria" autocomplete="off" spellcheck="false" enterkeyhint="search">
+                <button type="button" id="categorySearchClear" class="search-clear" aria-label="Fechar busca de categoria">
+                    <svg viewBox="0 0 16 16" aria-hidden="true">
+                        <circle cx="8" cy="8" r="7" />
+                        <path d="M5.5 5.5l5 5M10.5 5.5l-5 5" />
+                    </svg>
+                </button>
+            </label>
             <ul id="sidebarCategoryList" class="cat-list"></ul>
+            <p id="categorySearchEmpty" class="sidebar-empty" hidden>Nenhuma categoria encontrada</p>
         </nav>
 
         <main id="mainContent" class="content">
@@ -215,7 +236,7 @@
 
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-    <script src="assets/js/main.js?v=ef0c2b29a0"></script>
+    <script src="assets/js/main.js?v=a510bc3aa1"></script>
 </body>
 
 </html>
