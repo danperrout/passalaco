@@ -36,6 +36,27 @@ def esc(text):
     return html.escape(str(text), quote=True)
 
 
+def abs_url(url):
+    if not url:
+        return ""
+    return url if re.match(r"^https?://", url) else SITE_URL + url.lstrip("/")
+
+
+def share_meta(title):
+    share = LOJA.get("compartilhamento") or {}
+    url = abs_url(share.get("url") or LOJA["logo"]["url"])
+    tags = [f'    <meta property="og:image" content="{esc(url)}">']
+    if share.get("largura"):
+        tags.append(f'    <meta property="og:image:width" content="{share["largura"]}">')
+    if share.get("altura"):
+        tags.append(f'    <meta property="og:image:height" content="{share["altura"]}">')
+    tags.append(f'    <meta property="og:image:alt" content="{esc(title)}">')
+    card = "summary_large_image" if share.get("url") else "summary"
+    tags.append(f'    <meta name="twitter:card" content="{card}">')
+    tags.append(f'    <meta name="twitter:image" content="{esc(url)}">')
+    return "\n".join(tags)
+
+
 def category_name(fantasia):
     nome = fantasia.get("categoriaNome") or ""
     return CATEGORIAS.get(nome, nome)
@@ -264,7 +285,6 @@ def brand_region():
 
 def index_regions():
     title = f"{SITE_NAME} — Aluguel de fantasias"
-    logo = LOJA["logo"]
     return {
         "cabecalho": f"""    <meta name="theme-color" content="{esc(LOJA["cores"]["fundo"])}">
     <title>{esc(title)}</title>
@@ -278,8 +298,7 @@ def index_regions():
     <meta property="og:url" content="{esc(SITE_URL)}">
     <meta property="og:title" content="{esc(title)}">
     <meta property="og:description" content="{esc(LOJA["descricao"])}">
-    <meta property="og:image" content="{esc(logo["url"])}">
-    <meta name="twitter:card" content="summary">
+{share_meta(title)}
     <style>:root {{ {css_vars()} }}</style>
     <script>window.LOJA = {runtime_config()};</script>""",
         "marca": brand_region(),
@@ -293,12 +312,14 @@ def about_regions():
     historia = LOJA.get("historia") or []
     description = historia[0] if historia else LOJA["descricao"]
     redes = CONTATO.get("redes") or {}
+    foto = LOJA.get("fotoDaLoja") or {}
     json_ld = {
         "@context": "https://schema.org",
         "@type": "Store",
         "name": SITE_NAME,
         "url": url,
-        "image": LOJA["logo"]["url"],
+        "image": abs_url(foto.get("url") or LOJA["logo"]["url"]),
+        "logo": abs_url(LOJA["logo"]["url"]),
         "description": " ".join(historia),
         "address": CONTATO.get("endereco"),
         "telephone": [f"+55{re.sub(r'[^0-9]', '', f)}" for f in CONTATO.get("telefones") or []],
@@ -343,12 +364,17 @@ def about_regions():
                     </ul>
                 </section>""")
 
-    foto = LOJA.get("fotoDaLoja") or {}
     photo = ""
     if foto.get("url"):
-        photo = (f'\n            <figure class="about-photo"><img src="{esc(foto["url"])}" '
-                 f'alt="{esc(foto.get("descricao") or SITE_NAME)}"></figure>')
-    share_image = foto.get("url") or LOJA["logo"]["url"]
+        dims = ""
+        if foto.get("largura"):
+            dims += f' width="{foto["largura"]}"'
+        if foto.get("altura"):
+            dims += f' height="{foto["altura"]}"'
+        img_tag = f'<img src="{esc(foto["url"])}" alt="{esc(foto.get("descricao") or SITE_NAME)}"{dims}>'
+        if foto.get("webp"):
+            img_tag = f'<picture><source srcset="{esc(foto["webp"])}" type="image/webp">{img_tag}</picture>'
+        photo = f'\n            <figure class="about-photo">{img_tag}</figure>'
     story = "\n".join(f"                <p>{esc(p)}</p>" for p in historia)
     cta = whatsapp_link("Falar no WhatsApp ").replace("<a ", '<a class="whatsapp-cta" ', 1)
     return {
@@ -364,8 +390,7 @@ def about_regions():
     <meta property="og:url" content="{esc(url)}">
     <meta property="og:title" content="{esc(title)}">
     <meta property="og:description" content="{esc(description)}">
-    <meta property="og:image" content="{esc(share_image)}">
-    <meta name="twitter:card" content="summary">
+{share_meta(title)}
     <style>:root {{ {css_vars()} }}</style>
     <script type="application/ld+json">{json_ld}</script>""",
         "marca": brand_region(),

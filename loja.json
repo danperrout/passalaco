@@ -4,9 +4,14 @@
     "descricao": "Catálogo de aluguel de fantasias da Passa Laço. Busque por nome, código ou categoria.",
     "endereco": "https://danperrout.github.io/passalaco/",
     "logo": {
-        "url": "https://www.passalaco.com.br/img/passalaco.png",
+        "url": "assets/logo.png",
         "largura": 530,
         "altura": 150
+    },
+    "compartilhamento": {
+        "url": "assets/og-image.jpg",
+        "largura": 1200,
+        "altura": 630
     },
     "siteDaLoja": {
         "url": "https://www.passalaco.com.br",
@@ -35,7 +40,10 @@
         }
     },
     "fotoDaLoja": {
-        "url": "https://passalaco.com.br/img/loja/loja1.jpg",
+        "url": "assets/loja.jpg",
+        "webp": "assets/loja.webp",
+        "largura": 960,
+        "altura": 540,
         "descricao": "Loja Passa Laço Fantasias"
     },
     "historia": [
