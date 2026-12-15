@@ -3,7 +3,7 @@ name: Atualizar catálogo e ranking
 on:
   schedule:
     # Todo dia às 03:00 no horário de Brasília (06:00 UTC)
-    - cron: '0 6 * * *'
+    - cron: '23 6 * * *'
   workflow_dispatch:
 
 permissions:
