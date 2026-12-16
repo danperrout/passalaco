@@ -181,15 +181,44 @@ let categoriasSugeridas = {}; // output/categorias_sugeridas.json: sugestão de 
 const searchTextById = new Map(); // nome + análise, normalizados
 const themeTextById = new Map();  // só o tema descrito, normalizado
 
-function trackEvent(eventName, props = {}) {
+function trackEvent(eventName, props = {}, options) {
     try {
         if (window.posthog && typeof window.posthog.capture === 'function') {
-            window.posthog.capture(eventName, props);
+            window.posthog.capture(eventName, props, options);
         }
     } catch (e) {
         // analytics indisponível ou bloqueado: ignora sem afetar a navegação
     }
 }
+
+// Visualização = card carregado na tela (foto carregou). Para não gastar um evento por card,
+// junta os códigos e manda um só evento `cards_exibidos` a cada poucos segundos (ou ao sair da página)
+const cardsExibidosEnviados = new Set();
+let cardsExibidosFila = [];
+let cardsExibidosTimer = null;
+
+function flushCardsExibidos() {
+    clearTimeout(cardsExibidosTimer);
+    cardsExibidosTimer = null;
+    if (!cardsExibidosFila.length) return;
+    const ids = cardsExibidosFila;
+    cardsExibidosFila = [];
+    trackEvent('cards_exibidos', { fantasia_ids: ids, quantidade: ids.length }, { transport: 'sendBeacon' });
+}
+
+function registrarCardExibido(fantasiaId) {
+    const id = String(fantasiaId || '');
+    if (!id || cardsExibidosEnviados.has(id)) return;
+    cardsExibidosEnviados.add(id);
+    cardsExibidosFila.push(id);
+    if (cardsExibidosFila.length >= 100) flushCardsExibidos();
+    else if (!cardsExibidosTimer) cardsExibidosTimer = setTimeout(flushCardsExibidos, 3000);
+}
+
+window.addEventListener('pagehide', flushCardsExibidos);
+document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') flushCardsExibidos();
+});
 
 let searchTrackTimer = null;
 let lastTrackedSearch = '';
@@ -615,6 +644,7 @@ function createCostumeCard(fantasia) {
 
     img.onload = () => {
         img.classList.add('loaded');
+        registrarCardExibido(fantasia._id);
     };
     img.onerror = () => {
         card.remove();

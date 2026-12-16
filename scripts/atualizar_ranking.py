@@ -29,7 +29,7 @@ OUTPUT_PATH = os.path.join(ROOT, "output", "ranking.json")
 POSTHOG_HOST = os.environ.get("POSTHOG_HOST", "https://us.posthog.com").rstrip("/")
 POSTHOG_PROJECT_ID = os.environ.get("POSTHOG_PROJECT_ID", "569908").strip()
 POSTHOG_ENDPOINT = os.environ.get("POSTHOG_RANKING_ENDPOINT", "passalaco_ranking_mensal").strip()
-POSTHOG_ENDPOINT_VERSION = os.environ.get("POSTHOG_RANKING_VERSION", "1").strip()
+POSTHOG_ENDPOINT_VERSION = os.environ.get("POSTHOG_RANKING_VERSION", "2").strip()
 BRT = timezone(timedelta(hours=-3))
 MONTH_FILE_RE = re.compile(r"^(\d{4}-\d{2})\.json$")
 

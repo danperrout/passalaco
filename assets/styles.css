@@ -2463,9 +2463,18 @@ body.is-scrolled .topbar {
 
     .card-id,
     .card-views {
-        background: #fff;
         -webkit-backdrop-filter: none;
         backdrop-filter: none;
+    }
+
+    /* Fundo sólido: o código segue escuro com texto branco (antes ficava branco no branco) */
+    .card-id {
+        background: var(--label);
+        color: #ffffff;
+    }
+
+    .card-views {
+        background: #fff;
     }
 }
 
