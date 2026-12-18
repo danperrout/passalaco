@@ -1,0 +1,35 @@
+{
+  "id": 219,
+  "nome_original": "Batman",
+  "sexo": "Masculina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "preto",
+      "cinza",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "máscara",
+      "capa",
+      "luvas",
+      "botas",
+      "macacão"
+    ],
+    "material_visual": "tecido sintético",
+    "estilo_corte": "corte ajustado ao corpo com capa oversized",
+    "acessorios_visiveis": [
+      "máscara",
+      "botas",
+      "luvas"
+    ],
+    "tematica_detalhada": "personagem Batman"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/219.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 6.99,
+  "data_analise": "2026-12-18T13:00:51Z",
+  "data_criacao": "2026-12-18T13:00:51.922756+00:00"
+}

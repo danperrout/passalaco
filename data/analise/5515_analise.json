@@ -1,0 +1,32 @@
+{
+  "id": 5515,
+  "nome_original": "Chapolin",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "vermelho",
+      "amarelo"
+    ],
+    "pecas_inclusas": [
+      "boné com pompons",
+      "camisa de manga longa",
+      "shorts amarelos",
+      "calças vermelhas"
+    ],
+    "material_visual": "spandex",
+    "estilo_corte": "corte único (body)",
+    "acessorios_visiveis": [
+      "boné",
+      "pompoms"
+    ],
+    "tematica_detalhada": "personagem do Chaves (El Chavo) transformado em super-herói"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/5515.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 10.4,
+  "data_analise": "2026-12-18T13:02:32Z",
+  "data_criacao": "2026-12-18T13:02:32.375901+00:00"
+}

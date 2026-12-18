@@ -1,0 +1,36 @@
+{
+  "id": 9858,
+  "nome_original": "Gaucha",
+  "sexo": "Masculina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "preto",
+      "branco",
+      "vermelho"
+    ],
+    "pecas_inclusas": [
+      "chapéu",
+      "camisa",
+      "lenço",
+      "calça",
+      "cinto",
+      "botas"
+    ],
+    "material_visual": "tecido",
+    "estilo_corte": "camisa de mangas bufantes, calça preta, chapéu de aba larga",
+    "acessorios_visiveis": [
+      "chapéu preto",
+      "lenço vermelho",
+      "cinto preto"
+    ],
+    "tematica_detalhada": "Fantasia inspirada no personagem Zorro ou estilo faroeste."
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/9858.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 11.1,
+  "data_analise": "2026-12-18T13:04:05Z",
+  "data_criacao": "2026-12-18T13:04:05.153135+00:00"
+}

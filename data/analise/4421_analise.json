@@ -1,0 +1,33 @@
+{
+  "id": 4421,
+  "nome_original": "The Flash",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "vermelho",
+      "amarelo"
+    ],
+    "pecas_inclusas": [
+      "máscara",
+      "macacão",
+      "cinto",
+      "botas"
+    ],
+    "material_visual": "spandex",
+    "estilo_corte": "fantasia justa com acolchoamento muscular",
+    "acessorios_visiveis": [
+      "máscara",
+      "cinto",
+      "botas"
+    ],
+    "tematica_detalhada": "Fantasia do super-herói The Flash"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/4421.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 8.23,
+  "data_analise": "2026-12-18T13:10:22Z",
+  "data_criacao": "2026-12-18T13:10:22.415564+00:00"
+}

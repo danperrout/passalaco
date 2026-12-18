@@ -1,0 +1,35 @@
+{
+  "id": 9703,
+  "nome_original": "Papai Noel",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "vermelho",
+      "branco",
+      "preto"
+    ],
+    "pecas_inclusas": [
+      "jaqueta",
+      "calça",
+      "boné",
+      "cinto",
+      "bota"
+    ],
+    "material_visual": "seda brilhante",
+    "estilo_corte": "corte tradicional",
+    "acessorios_visiveis": [
+      "cinto",
+      "bota",
+      "boné"
+    ],
+    "tematica_detalhada": "Personagem de Natal - Santa Claus"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/9703.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 7.68,
+  "data_analise": "2026-12-18T13:08:09Z",
+  "data_criacao": "2026-12-18T13:08:09.345259+00:00"
+}

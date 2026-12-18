@@ -1,0 +1,34 @@
+{
+  "id": 3814,
+  "nome_original": "Sininho Bebe",
+  "sexo": "Feminina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "verde",
+      "verde claro",
+      "dourado"
+    ],
+    "pecas_inclusas": [
+      "vestido",
+      "asas",
+      "tiara",
+      "bolsa"
+    ],
+    "material_visual": "cetim e tule",
+    "estilo_corte": "vestido sem mangas com saia camadas",
+    "acessorios_visiveis": [
+      "asas",
+      "coroa",
+      "bolsa"
+    ],
+    "tematica_detalhada": "Fantasia de fada verde."
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/3814.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 9.56,
+  "data_analise": "2026-12-18T13:10:06Z",
+  "data_criacao": "2026-12-18T13:10:06.414415+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "id": 5145,
+  "nome_original": "Rainha de Copas",
+  "sexo": "Feminina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Vermelho",
+      "Preto",
+      "Bege",
+      "Dourado"
+    ],
+    "pecas_inclusas": [
+      "Corona",
+      "Vestido",
+      "Mangas"
+    ],
+    "material_visual": "Tecido sintético",
+    "estilo_corte": "Fantasia de rainha com corpete e saia rodada",
+    "acessorios_visiveis": [
+      "Corona"
+    ],
+    "tematica_detalhada": "Personagem da Rainha de Copas de Alice no País das Maravilhas"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/5145.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 9.59,
+  "data_analise": "2026-12-18T13:09:15Z",
+  "data_criacao": "2026-12-18T13:09:15.991834+00:00"
+}

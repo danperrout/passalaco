@@ -1,0 +1,30 @@
+{
+  "id": 8501,
+  "nome_original": "Presidiario",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "preto",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "camisa de listras",
+      "shorts de listras",
+      "boné"
+    ],
+    "material_visual": "tecido listrado (poliéster ou algodão) com aspecto de uniforme",
+    "estilo_corte": "corte solto e confortável, típico de uniforme prisional",
+    "acessorios_visiveis": [
+      "boné com número 171"
+    ],
+    "tematica_detalhada": "personagem de prisioneiro"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/8501.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 4.4,
+  "data_analise": "2026-12-18T13:08:45Z",
+  "data_criacao": "2026-12-18T13:08:45.582727+00:00"
+}

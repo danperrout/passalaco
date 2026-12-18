@@ -1,0 +1,33 @@
+{
+  "id": 4670,
+  "nome_original": "Tigresa",
+  "sexo": "Feminina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "preto",
+      "marrom",
+      "bege",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "vestido",
+      "tiara com orelhas",
+      "peruca"
+    ],
+    "material_visual": "tule e pelúcia sintética",
+    "estilo_corte": "curto, alças finas, saia rodada",
+    "acessorios_visiveis": [
+      "tiara com orelhas de animal",
+      "peruca castanha com franja"
+    ],
+    "tematica_detalhada": "Fantasia de onça ou leopardo com estilo divertido e curto."
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/4670.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 11.93,
+  "data_analise": "2026-12-18T13:10:35Z",
+  "data_criacao": "2026-12-18T13:10:35.378933+00:00"
+}

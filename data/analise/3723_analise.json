@@ -1,0 +1,27 @@
+{
+  "id": 3723,
+  "nome_original": "Camisa",
+  "sexo": "Masculina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Vermelho",
+      "Preto"
+    ],
+    "pecas_inclusas": [
+      "Camisa xadrez vermelha",
+      "Calça preta"
+    ],
+    "material_visual": "Tecido xadrez (provavelmente flanela ou algodão)",
+    "estilo_corte": "Camisa de botão manga longa, corte reto",
+    "acessorios_visiveis": [],
+    "tematica_detalhada": "Fantasia de lenhador com camisa xadrez vermelha."
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/3723.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 7.29,
+  "data_analise": "2026-12-18T13:01:42Z",
+  "data_criacao": "2026-12-18T13:01:42.196025+00:00"
+}

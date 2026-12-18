@@ -1,0 +1,30 @@
+{
+  "id": 3100,
+  "nome_original": "Espanhola",
+  "sexo": "Feminina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Vermelho",
+      "Preto"
+    ],
+    "pecas_inclusas": [
+      "Vestido",
+      "Touca com véu"
+    ],
+    "material_visual": "Tecido sintético e renda",
+    "estilo_corte": "Um ombro só com saia rodada",
+    "acessorios_visiveis": [
+      "Touca com véu e flor",
+      "Flor aplicada na cintura"
+    ],
+    "tematica_detalhada": "Fantasia de bailarina flamenca espanhola"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/3100.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 13.24,
+  "data_analise": "2026-12-18T13:03:07Z",
+  "data_criacao": "2026-12-18T13:03:07.364724+00:00"
+}

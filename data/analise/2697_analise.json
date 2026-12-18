@@ -1,0 +1,32 @@
+{
+  "id": 2697,
+  "nome_original": "Galo",
+  "sexo": "Masculina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "amarelo",
+      "branco",
+      "vermelho"
+    ],
+    "pecas_inclusas": [
+      "capuz",
+      "macacão",
+      "pés"
+    ],
+    "material_visual": "plush",
+    "estilo_corte": "macacão com capuz",
+    "acessorios_visiveis": [
+      "bigode vermelho",
+      "bico vermelho"
+    ],
+    "tematica_detalhada": "Personagem de galinha"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/2697.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 9.36,
+  "data_analise": "2026-12-18T13:03:53Z",
+  "data_criacao": "2026-12-18T13:03:53.349786+00:00"
+}

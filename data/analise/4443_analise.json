@@ -1,0 +1,38 @@
+{
+  "id": 4443,
+  "nome_original": "Harry Potter Hermione",
+  "sexo": "Feminina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "preto",
+      "vermelho",
+      "dourado",
+      "cinza"
+    ],
+    "pecas_inclusas": [
+      "capacote",
+      "camisa",
+      "gravata",
+      "cinturão",
+      "saia",
+      "emblema"
+    ],
+    "material_visual": "tecido sintético",
+    "estilo_corte": "corte tradicional de uniforme escolar",
+    "acessorios_visiveis": [
+      "gravata",
+      "cinturão",
+      "emblema",
+      "anel"
+    ],
+    "tematica_detalhada": "Uniforme da casa Gryffindor de Harry Potter"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/4443.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 13.45,
+  "data_analise": "2026-12-18T13:04:22Z",
+  "data_criacao": "2026-12-18T13:04:22.904744+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 7659,
+  "nome_original": "Jack Sparrow",
+  "sexo": "Masculina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Preto",
+      "Marrom",
+      "Vermelho",
+      "Branco"
+    ],
+    "pecas_inclusas": [
+      "Chapéu tricorn",
+      "Casaco",
+      "Colete",
+      "Camisa branca",
+      "Calça preta",
+      "Faixa vermelha"
+    ],
+    "material_visual": "Tecido com aspecto de veludo e algodão",
+    "estilo_corte": "Casaco longo estilo pirata vintage",
+    "acessorios_visiveis": [
+      "Chapéu com fitas pretas",
+      "Peruca de dreadlocks",
+      "Faixa vermelha na cintura"
+    ],
+    "tematica_detalhada": "Fantasia de pirata"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/7659.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 11.0,
+  "data_analise": "2026-12-18T13:04:51Z",
+  "data_criacao": "2026-12-18T13:04:51.358186+00:00"
+}

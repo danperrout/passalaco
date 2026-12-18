@@ -1,0 +1,31 @@
+{
+  "id": 6556,
+  "nome_original": "Jaqueta",
+  "sexo": "Masculina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Preto",
+      "Prateado",
+      "Branco"
+    ],
+    "pecas_inclusas": [
+      "Jaqueta preta",
+      "Calça prateada",
+      "Cinto preto"
+    ],
+    "material_visual": "Couro sintético brilhante (jaqueta), tecido acetinado ou brilhante (calça e colarinho)",
+    "estilo_corte": "Jaqueta estilo motoqueiro ou roqueiro com zíper diagonal e colarinho branco estendido",
+    "acessorios_visiveis": [
+      "Cinto preto com fivela metálica"
+    ],
+    "tematica_detalhada": "Fantasia de estilo roqueiro ou motoqueiro para boneco masculino"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/6556.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 12.4,
+  "data_analise": "2026-12-18T13:05:04Z",
+  "data_criacao": "2026-12-18T13:05:04.803897+00:00"
+}

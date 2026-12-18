@@ -1,0 +1,36 @@
+{
+  "id": 1284,
+  "nome_original": "Shrek",
+  "sexo": "Masculina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "verde",
+      "branco",
+      "preto",
+      "marrom"
+    ],
+    "pecas_inclusas": [
+      "boné verde com orelhas",
+      "camisa branca de manga longa",
+      "colete preto",
+      "calça verde",
+      "cinto marrom",
+      "bota marrom"
+    ],
+    "material_visual": "tecido",
+    "estilo_corte": "corte solto",
+    "acessorios_visiveis": [
+      "boné verde com orelhas",
+      "cinto marrom"
+    ],
+    "tematica_detalhada": "personagem ogro (Shrek)"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/1284.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 10.69,
+  "data_analise": "2026-12-18T13:09:55Z",
+  "data_criacao": "2026-12-18T13:09:55.799075+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "id": 7000,
+  "nome_original": "Carimbo",
+  "sexo": "Feminina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "rosa",
+      "preto"
+    ],
+    "pecas_inclusas": [
+      "blusa off-the-shoulder",
+      "saia rodada",
+      "cintura alta",
+      "cinturão"
+    ],
+    "material_visual": "sintético brilhante",
+    "estilo_corte": "corte romântico",
+    "acessorios_visiveis": [],
+    "tematica_detalhada": "Traje típico de bailarina mexicana"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/7000.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 9.52,
+  "data_analise": "2026-12-18T13:02:11Z",
+  "data_criacao": "2026-12-18T13:02:11.087678+00:00"
+}

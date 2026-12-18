@@ -1,0 +1,32 @@
+{
+  "id": 6390,
+  "nome_original": "Jasmine",
+  "sexo": "Feminina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "turquesa",
+      "branco",
+      "dourado"
+    ],
+    "pecas_inclusas": [
+      "top",
+      "calça",
+      "capa de ombro",
+      "adereço de cabeça"
+    ],
+    "material_visual": "tecido sintético",
+    "estilo_corte": "corte harem",
+    "acessorios_visiveis": [
+      "adereço de cabeça"
+    ],
+    "tematica_detalhada": "tema de princesa árabe"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/6390.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 13.75,
+  "data_analise": "2026-12-18T13:05:19Z",
+  "data_criacao": "2026-12-18T13:05:19.263661+00:00"
+}

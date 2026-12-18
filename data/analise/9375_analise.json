@@ -1,0 +1,28 @@
+{
+  "id": 9375,
+  "nome_original": "Coroa Guardada",
+  "sexo": "Feminina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "dourado",
+      "transparente"
+    ],
+    "pecas_inclusas": [
+      "tiara"
+    ],
+    "material_visual": "metal dourado com strass",
+    "estilo_corte": "tiara ornamentada",
+    "acessorios_visiveis": [
+      "tiara de strass"
+    ],
+    "tematica_detalhada": "Acessório de realeza ou princesa."
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/9375.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 8.95,
+  "data_analise": "2026-12-18T13:02:43Z",
+  "data_criacao": "2026-12-18T13:02:43.973309+00:00"
+}

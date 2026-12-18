@@ -1,0 +1,33 @@
+{
+  "id": 8238,
+  "nome_original": "Mario",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "vermelho",
+      "azul"
+    ],
+    "pecas_inclusas": [
+      "boné",
+      "camisa de manga longa",
+      "sobrepano",
+      "calça",
+      "luvas"
+    ],
+    "material_visual": "pano",
+    "estilo_corte": "casual",
+    "acessorios_visiveis": [
+      "boné",
+      "luvas"
+    ],
+    "tematica_detalhada": "personagem Mario da Nintendo"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/8238.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 5.56,
+  "data_analise": "2026-12-18T13:06:40Z",
+  "data_criacao": "2026-12-18T13:06:40.177344+00:00"
+}

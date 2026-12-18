@@ -1,0 +1,33 @@
+{
+  "id": 3803,
+  "nome_original": "Capitao America",
+  "sexo": "Masculina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "azul",
+      "vermelho",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "máscara",
+      "roupa",
+      "luvas",
+      "botas"
+    ],
+    "material_visual": "tecido sintético",
+    "estilo_corte": "corte completo",
+    "acessorios_visiveis": [
+      "máscara",
+      "cinturão"
+    ],
+    "tematica_detalhada": "Fantasia do super-herói Capitão América"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/3803.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 14.68,
+  "data_analise": "2026-12-18T13:02:00Z",
+  "data_criacao": "2026-12-18T13:02:00.858303+00:00"
+}

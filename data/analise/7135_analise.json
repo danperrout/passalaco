@@ -1,0 +1,31 @@
+{
+  "id": 7135,
+  "nome_original": "Malevola Com Capa",
+  "sexo": "Feminina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "preto"
+    ],
+    "pecas_inclusas": [
+      "vestido",
+      "coroa de chifres",
+      "colar",
+      "luvas"
+    ],
+    "material_visual": "veludo",
+    "estilo_corte": "corte longo e assimétrico",
+    "acessorios_visiveis": [
+      "coroa de chifres",
+      "colar"
+    ],
+    "tematica_detalhada": "Fantasia inspirada no personagem Maleficent, a bruxa das sombras"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/7135.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 13.02,
+  "data_analise": "2026-12-18T13:06:04Z",
+  "data_criacao": "2026-12-18T13:06:04.911066+00:00"
+}

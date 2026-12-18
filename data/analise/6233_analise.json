@@ -1,0 +1,35 @@
+{
+  "id": 6233,
+  "nome_original": "Minions",
+  "sexo": "Feminina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Azul",
+      "Amarelo",
+      "Preto",
+      "Loiro"
+    ],
+    "pecas_inclusas": [
+      "Peruca loira com antenas",
+      "Óculos de proteção",
+      "Camiseta amarela",
+      "Vestido macacão azul"
+    ],
+    "material_visual": "Tecido e plástico",
+    "estilo_corte": "Macacão vestido com alças",
+    "acessorios_visiveis": [
+      "Peruca",
+      "Antenas",
+      "Óculos"
+    ],
+    "tematica_detalhada": "Personagem Minion feminino do filme Meu Malvado Favorito"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/6233.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 11.0,
+  "data_analise": "2026-12-18T13:06:53Z",
+  "data_criacao": "2026-12-18T13:06:53.111909+00:00"
+}

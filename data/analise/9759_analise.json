@@ -1,0 +1,30 @@
+{
+  "id": 9759,
+  "nome_original": "Presidiário",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Preto",
+      "Branco"
+    ],
+    "pecas_inclusas": [
+      "Camiseta",
+      "Bermuda",
+      "Boné"
+    ],
+    "material_visual": "Tecido listrado",
+    "estilo_corte": "Manga curta e bermuda curta",
+    "acessorios_visiveis": [
+      "Boné listrado"
+    ],
+    "tematica_detalhada": "Fantasia de presidiário com o número 171"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/9759.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 8.95,
+  "data_analise": "2026-12-18T13:08:55Z",
+  "data_criacao": "2026-12-18T13:08:55.244798+00:00"
+}

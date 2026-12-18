@@ -1,0 +1,26 @@
+{
+  "id": 2614,
+  "nome_original": "Calça",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "preto",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "calça"
+    ],
+    "material_visual": "tweed",
+    "estilo_corte": "corte reto",
+    "acessorios_visiveis": [],
+    "tematica_detalhada": "roupa de inverno com padrão xadrez"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/2614.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 5.9,
+  "data_analise": "2026-12-18T13:01:33Z",
+  "data_criacao": "2026-12-18T13:01:33.868924+00:00"
+}

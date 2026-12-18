@@ -1,0 +1,32 @@
+{
+  "id": 10256,
+  "nome_original": "Paquita",
+  "sexo": "Feminina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Azul",
+      "Dourado",
+      "Branco"
+    ],
+    "pecas_inclusas": [
+      "Chapéu",
+      "Jaqueta curta",
+      "Shorts brancos"
+    ],
+    "material_visual": "Tecido brilhante (cetim) com franjas e bordados dourados",
+    "estilo_corte": "Estilo banda marcial / militar",
+    "acessorios_visiveis": [
+      "Chapéu com pluma",
+      "Bordados dourados no peito"
+    ],
+    "tematica_detalhada": "Fantasia de majorete ou passista de banda marcial com tema azul e dourado."
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/10256.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 10.61,
+  "data_analise": "2026-12-18T13:08:32Z",
+  "data_criacao": "2026-12-18T13:08:32.882596+00:00"
+}

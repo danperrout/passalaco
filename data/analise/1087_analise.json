@@ -1,0 +1,30 @@
+{
+  "id": 1087,
+  "nome_original": "Panico",
+  "sexo": "Masculina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "preto",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "máscara",
+      "capa",
+      "luvas"
+    ],
+    "material_visual": "tecido e látex",
+    "estilo_corte": "corte longo e amplo",
+    "acessorios_visiveis": [
+      "luvas brancas"
+    ],
+    "tematica_detalhada": "personagem Ghostface da franquia Scream"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/1087.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 8.56,
+  "data_analise": "2026-12-18T13:07:45Z",
+  "data_criacao": "2026-12-18T13:07:45.257851+00:00"
+}

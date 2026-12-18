@@ -1,0 +1,33 @@
+{
+  "id": 6152,
+  "nome_original": "Minions",
+  "sexo": "Masculina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "azul",
+      "amarelo",
+      "preto"
+    ],
+    "pecas_inclusas": [
+      "macacão azul",
+      "camiseta amarela de manga longa",
+      "peruca preta",
+      "óculos"
+    ],
+    "material_visual": "tecido",
+    "estilo_corte": "macacão com alças",
+    "acessorios_visiveis": [
+      "óculos de proteção",
+      "mechas de cabelo"
+    ],
+    "tematica_detalhada": "Personagem Minion do filme Meu Malvado Favorito."
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/6152.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 7.44,
+  "data_analise": "2026-12-18T13:07:01Z",
+  "data_criacao": "2026-12-18T13:07:01.425066+00:00"
+}

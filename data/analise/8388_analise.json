@@ -1,0 +1,30 @@
+{
+  "id": 8388,
+  "nome_original": "Esqueleto",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Preto",
+      "Branco"
+    ],
+    "pecas_inclusas": [
+      "Macacão integral",
+      "Capuz com caveira",
+      "Luvas brancas"
+    ],
+    "material_visual": "Tecido elástico tipo spandex",
+    "estilo_corte": "Ajustado ao corpo (morph suit), manga longa e perna comprida",
+    "acessorios_visiveis": [
+      "Luvas brancas"
+    ],
+    "tematica_detalhada": "Fantasia de esqueleto completo para Halloween ou festas à fantasia."
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/8388.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 12.81,
+  "data_analise": "2026-12-18T13:03:20Z",
+  "data_criacao": "2026-12-18T13:03:20.886464+00:00"
+}

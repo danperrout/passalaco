@@ -3433,15 +3433,15 @@
   },
   {
     "nome": "Arabe",
-    "_id": 4794,
-    "img": 4794,
-    "imgUrl": "https://www.passalaco.com.br/img/4794.jpg",
+    "_id": 4792,
+    "img": 4792,
+    "imgUrl": "https://www.passalaco.com.br/img/4792.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Arabe",
@@ -3688,15 +3688,15 @@
   },
   {
     "nome": "Arlequina",
-    "_id": 8531,
-    "img": 8531,
-    "imgUrl": "https://www.passalaco.com.br/img/8531.jpg",
+    "_id": 8532,
+    "img": 8532,
+    "imgUrl": "https://www.passalaco.com.br/img/8532.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Arlequina",
@@ -3711,15 +3711,15 @@
   },
   {
     "nome": "Arlequina",
-    "_id": 8539,
-    "img": 8539,
-    "imgUrl": "https://www.passalaco.com.br/img/8539.jpg",
+    "_id": 8542,
+    "img": 8542,
+    "imgUrl": "https://www.passalaco.com.br/img/8542.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Arlequina",
@@ -3933,6 +3933,18 @@
     "criadoEm": "2026-07-27 11:13:59"
   },
   {
+    "nome": "Asa",
+    "_id": 8479,
+    "img": 8479,
+    "imgUrl": "https://www.passalaco.com.br/img/8479.jpg",
+    "categoria": 0,
+    "categoriaNome": "Outras",
+    "sexo": "Feminina",
+    "tipo": "Infantil",
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
+  },
+  {
     "nome": "Asa Preta",
     "_id": 7227,
     "img": 7227,
@@ -3982,11 +3994,12 @@
     "_id": 128,
     "img": 128,
     "imgUrl": "https://www.passalaco.com.br/img/128.jpg",
-    "categoria": 695,
-    "categoriaNome": "Profissões",
+    "categoria": 704,
+    "categoriaNome": "Roupas de Época",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Astronauta",
@@ -4640,15 +4653,15 @@
   },
   {
     "nome": "Batgirl",
-    "_id": 6081,
-    "img": 6081,
-    "imgUrl": "https://www.passalaco.com.br/img/6081.jpg",
+    "_id": 6647,
+    "img": 6647,
+    "imgUrl": "https://www.passalaco.com.br/img/6647.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Batgirl Lilas",
@@ -4686,14 +4699,15 @@
   },
   {
     "nome": "Batman",
-    "_id": 5978,
-    "img": 5978,
-    "imgUrl": "https://www.passalaco.com.br/img/5978.jpg",
+    "_id": 219,
+    "img": 219,
+    "imgUrl": "https://www.passalaco.com.br/img/219.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Batman",
@@ -5021,11 +5035,12 @@
     "_id": 228,
     "img": 228,
     "imgUrl": "https://www.passalaco.com.br/img/228.jpg",
-    "categoria": 704,
-    "categoriaNome": "Roupas de Época",
+    "categoria": 696,
+    "categoriaNome": "Super-heróis",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Bela",
@@ -5692,11 +5707,12 @@
     "_id": 8666,
     "img": 8666,
     "imgUrl": "https://www.passalaco.com.br/img/8666.jpg",
-    "categoria": 15,
-    "categoriaNome": "Natalinas",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Boneco Urso",
@@ -5755,15 +5771,15 @@
   },
   {
     "nome": "Bope",
-    "_id": 3057,
-    "img": 3057,
-    "imgUrl": "https://www.passalaco.com.br/img/3057.jpg",
+    "_id": 4399,
+    "img": 4399,
+    "imgUrl": "https://www.passalaco.com.br/img/4399.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Bope",
@@ -5778,14 +5794,15 @@
   },
   {
     "nome": "Bope",
-    "_id": 8933,
-    "img": 8933,
-    "imgUrl": "https://www.passalaco.com.br/img/8933.jpg",
+    "_id": 8932,
+    "img": 8932,
+    "imgUrl": "https://www.passalaco.com.br/img/8932.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Borboleta",
@@ -6278,12 +6295,12 @@
     "_id": 8329,
     "img": 8329,
     "imgUrl": "https://www.passalaco.com.br/img/8329.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 2129,
+    "categoriaNome": "Halloween Adulto",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Bruxa",
@@ -6477,12 +6494,12 @@
     "_id": 9538,
     "img": 9538,
     "imgUrl": "https://www.passalaco.com.br/img/9538.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 2130,
+    "categoriaNome": "Halloween Infantil",
     "sexo": "Feminina",
     "tipo": "Infantil",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Bruxa",
@@ -6533,24 +6550,24 @@
     "_id": 9630,
     "img": 9630,
     "imgUrl": "https://www.passalaco.com.br/img/9630.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 1617,
+    "categoriaNome": "Plus Size",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Bruxa",
     "_id": 9569,
     "img": 9569,
     "imgUrl": "https://www.passalaco.com.br/img/9569.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 12,
+    "categoriaNome": "Halloween",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Bruxa Com Capa Preta",
@@ -6625,12 +6642,12 @@
     "_id": 9540,
     "img": 9540,
     "imgUrl": "https://www.passalaco.com.br/img/9540.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 2130,
+    "categoriaNome": "Halloween Infantil",
     "sexo": "Masculina",
     "tipo": "Infantil",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Bruxinha Esqueleto",
@@ -6667,14 +6684,15 @@
   },
   {
     "nome": "Bruxinha Esqueleto",
-    "_id": 8383,
-    "img": 8383,
-    "imgUrl": "https://www.passalaco.com.br/img/8383.jpg",
+    "_id": 5252,
+    "img": 5252,
+    "imgUrl": "https://www.passalaco.com.br/img/5252.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Bruxinha Esqueleto",
@@ -6999,26 +7017,27 @@
   },
   {
     "nome": "Calça",
-    "_id": 3431,
-    "img": 3431,
-    "imgUrl": "https://www.passalaco.com.br/img/3431.jpg",
+    "_id": 2616,
+    "img": 2616,
+    "imgUrl": "https://www.passalaco.com.br/img/2616.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Calça",
-    "_id": 2615,
-    "img": 2615,
-    "imgUrl": "https://www.passalaco.com.br/img/2615.jpg",
+    "_id": 2614,
+    "img": 2614,
+    "imgUrl": "https://www.passalaco.com.br/img/2614.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Camisa",
@@ -7055,15 +7074,15 @@
   },
   {
     "nome": "Camisa",
-    "_id": 3568,
-    "img": 3568,
-    "imgUrl": "https://www.passalaco.com.br/img/3568.jpg",
+    "_id": 3723,
+    "img": 3723,
+    "imgUrl": "https://www.passalaco.com.br/img/3723.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Camisa",
@@ -7599,15 +7618,15 @@
   },
   {
     "nome": "Cangaceiro Calça",
-    "_id": 7036,
-    "img": 7036,
-    "imgUrl": "https://www.passalaco.com.br/img/7036.jpg",
+    "_id": 7062,
+    "img": 7062,
+    "imgUrl": "https://www.passalaco.com.br/img/7062.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Canguru",
@@ -7699,6 +7718,18 @@
   },
   {
     "nome": "Capa",
+    "_id": 2401,
+    "img": 2401,
+    "imgUrl": "https://www.passalaco.com.br/img/2401.jpg",
+    "categoria": 0,
+    "categoriaNome": "Outras",
+    "sexo": "Feminina",
+    "tipo": "Infantil",
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
+  },
+  {
+    "nome": "Capa",
     "_id": 3991,
     "img": 3991,
     "imgUrl": "https://www.passalaco.com.br/img/3991.jpg",
@@ -7713,17 +7744,6 @@
     "_id": 8376,
     "img": 8376,
     "imgUrl": "https://www.passalaco.com.br/img/8376.jpg",
-    "categoria": 0,
-    "categoriaNome": "Outras",
-    "sexo": "Feminina",
-    "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
-  },
-  {
-    "nome": "Capa",
-    "_id": 8333,
-    "img": 8333,
-    "imgUrl": "https://www.passalaco.com.br/img/8333.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
@@ -7794,28 +7814,6 @@
     "categoriaNome": "Halloween",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
-  },
-  {
-    "nome": "Capa Roxa",
-    "_id": 9596,
-    "img": 9596,
-    "imgUrl": "https://www.passalaco.com.br/img/9596.jpg",
-    "categoria": 0,
-    "categoriaNome": "Outras",
-    "sexo": "Masculina",
-    "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
-  },
-  {
-    "nome": "Capetinha",
-    "_id": 2401,
-    "img": 2401,
-    "imgUrl": "https://www.passalaco.com.br/img/2401.jpg",
-    "categoria": 0,
-    "categoriaNome": "Outras",
-    "sexo": "Feminina",
-    "tipo": "Infantil",
     "criadoEm": "2026-07-27 11:13:59"
   },
   {
@@ -7943,26 +7941,27 @@
   },
   {
     "nome": "Capitao America",
-    "_id": 4565,
-    "img": 4565,
-    "imgUrl": "https://www.passalaco.com.br/img/4565.jpg",
+    "_id": 3803,
+    "img": 3803,
+    "imgUrl": "https://www.passalaco.com.br/img/3803.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Capitao America",
-    "_id": 5433,
-    "img": 5433,
-    "imgUrl": "https://www.passalaco.com.br/img/5433.jpg",
+    "_id": 6477,
+    "img": 6477,
+    "imgUrl": "https://www.passalaco.com.br/img/6477.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Capitao America",
@@ -8439,11 +8438,12 @@
     "_id": 9141,
     "img": 9141,
     "imgUrl": "https://www.passalaco.com.br/img/9141.jpg",
-    "categoria": 1994,
-    "categoriaNome": "Carnaval",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Carnaval",
@@ -8758,11 +8758,12 @@
     "_id": 9362,
     "img": 9362,
     "imgUrl": "https://www.passalaco.com.br/img/9362.jpg",
-    "categoria": 1994,
-    "categoriaNome": "Carnaval",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Carnaval",
@@ -9085,15 +9086,15 @@
   },
   {
     "nome": "Carrossel",
-    "_id": 10008,
-    "img": 10008,
-    "imgUrl": "https://www.passalaco.com.br/img/10008.jpg",
+    "_id": 10007,
+    "img": 10007,
+    "imgUrl": "https://www.passalaco.com.br/img/10007.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Carrossel",
@@ -9885,36 +9886,36 @@
     "_id": 8024,
     "img": 8024,
     "imgUrl": "https://www.passalaco.com.br/img/8024.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 2129,
+    "categoriaNome": "Halloween Adulto",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Caveira Mexicana",
     "_id": 8859,
     "img": 8859,
     "imgUrl": "https://www.passalaco.com.br/img/8859.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 2129,
+    "categoriaNome": "Halloween Adulto",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Caveira Mexicana",
     "_id": 8094,
     "img": 8094,
     "imgUrl": "https://www.passalaco.com.br/img/8094.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 2129,
+    "categoriaNome": "Halloween Adulto",
     "sexo": "Masculina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Caveira Mexicana",
@@ -9932,12 +9933,12 @@
     "_id": 9093,
     "img": 9093,
     "imgUrl": "https://www.passalaco.com.br/img/9093.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 1617,
+    "categoriaNome": "Plus Size",
     "sexo": "Masculina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Caveira Mexicana",
@@ -10462,14 +10463,15 @@
   },
   {
     "nome": "Chapolim",
-    "_id": 9503,
-    "img": 9503,
-    "imgUrl": "https://www.passalaco.com.br/img/9503.jpg",
+    "_id": 9181,
+    "img": 9181,
+    "imgUrl": "https://www.passalaco.com.br/img/9181.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Chapolim",
@@ -10484,15 +10486,15 @@
   },
   {
     "nome": "Chapolin",
-    "_id": 2310,
-    "img": 2310,
-    "imgUrl": "https://www.passalaco.com.br/img/2310.jpg",
+    "_id": 5515,
+    "img": 5515,
+    "imgUrl": "https://www.passalaco.com.br/img/5515.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Chapolin",
@@ -11741,7 +11743,7 @@
     "criadoEm": "2026-07-27 11:13:59"
   },
   {
-    "nome": "Cisne Negro",
+    "nome": "Cisne Negro R$150,0 Sem a Asa",
     "_id": 7293,
     "img": 7293,
     "imgUrl": "https://www.passalaco.com.br/img/7293.jpg",
@@ -11749,7 +11751,8 @@
     "categoriaNome": "Personagens",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Cleopatra",
@@ -11786,15 +11789,15 @@
   },
   {
     "nome": "Cleopatra",
-    "_id": 6066,
-    "img": 6066,
-    "imgUrl": "https://www.passalaco.com.br/img/6066.jpg",
+    "_id": 6039,
+    "img": 6039,
+    "imgUrl": "https://www.passalaco.com.br/img/6039.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Cleopatra",
@@ -12536,15 +12539,15 @@
   },
   {
     "nome": "Colete",
-    "_id": 3380,
-    "img": 3380,
-    "imgUrl": "https://www.passalaco.com.br/img/3380.jpg",
+    "_id": 3573,
+    "img": 3573,
+    "imgUrl": "https://www.passalaco.com.br/img/3573.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Colete",
@@ -12779,15 +12782,15 @@
   },
   {
     "nome": "Comandante",
-    "_id": 5511,
-    "img": 5511,
-    "imgUrl": "https://www.passalaco.com.br/img/5511.jpg",
+    "_id": 5512,
+    "img": 5512,
+    "imgUrl": "https://www.passalaco.com.br/img/5512.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Comandante",
@@ -13122,6 +13125,18 @@
   },
   {
     "nome": "Condessa",
+    "_id": 6904,
+    "img": 6904,
+    "imgUrl": "https://www.passalaco.com.br/img/6904.jpg",
+    "categoria": 0,
+    "categoriaNome": "Outras",
+    "sexo": "Feminina",
+    "tipo": "Adulta",
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
+  },
+  {
+    "nome": "Condessa",
     "_id": 8326,
     "img": 8326,
     "imgUrl": "https://www.passalaco.com.br/img/8326.jpg",
@@ -13180,24 +13195,24 @@
     "_id": 10437,
     "img": 10437,
     "imgUrl": "https://www.passalaco.com.br/img/10437.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 2129,
+    "categoriaNome": "Halloween Adulto",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Condessa",
     "_id": 10438,
     "img": 10438,
     "imgUrl": "https://www.passalaco.com.br/img/10438.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 2129,
+    "categoriaNome": "Halloween Adulto",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Confecçao Lampiao",
@@ -13536,15 +13551,15 @@
   },
   {
     "nome": "Coroa Guardada",
-    "_id": 9379,
-    "img": 9379,
-    "imgUrl": "https://www.passalaco.com.br/img/9379.jpg",
+    "_id": 9375,
+    "img": 9375,
+    "imgUrl": "https://www.passalaco.com.br/img/9375.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Coroa Guardada",
@@ -13637,15 +13652,15 @@
   },
   {
     "nome": "Corset",
-    "_id": 9123,
-    "img": 9123,
-    "imgUrl": "https://www.passalaco.com.br/img/9123.jpg",
+    "_id": 9131,
+    "img": 9131,
+    "imgUrl": "https://www.passalaco.com.br/img/9131.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
-    "sexo": "Feminina",
-    "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "sexo": "N/A",
+    "tipo": "N/A",
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Corset",
@@ -14001,11 +14016,23 @@
   },
   {
     "nome": "Cruela",
-    "_id": 9089,
-    "img": 9089,
-    "imgUrl": "https://www.passalaco.com.br/img/9089.jpg",
+    "_id": 9090,
+    "img": 9090,
+    "imgUrl": "https://www.passalaco.com.br/img/9090.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
+    "sexo": "Feminina",
+    "tipo": "Adulta",
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
+  },
+  {
+    "nome": "Cruela",
+    "_id": 9088,
+    "img": 9088,
+    "imgUrl": "https://www.passalaco.com.br/img/9088.jpg",
+    "categoria": 710,
+    "categoriaNome": "Personagens",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59"
@@ -14017,17 +14044,6 @@
     "imgUrl": "https://www.passalaco.com.br/img/9087.jpg",
     "categoria": 697,
     "categoriaNome": "Filmes/TV",
-    "sexo": "Feminina",
-    "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
-  },
-  {
-    "nome": "Cruela",
-    "_id": 9088,
-    "img": 9088,
-    "imgUrl": "https://www.passalaco.com.br/img/9088.jpg",
-    "categoria": 710,
-    "categoriaNome": "Personagens",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59"
@@ -14070,12 +14086,12 @@
     "_id": 10445,
     "img": 10445,
     "imgUrl": "https://www.passalaco.com.br/img/10445.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 697,
+    "categoriaNome": "Filmes/TV",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Cuca",
@@ -15599,17 +15615,6 @@
     "criadoEm": "2026-07-27 11:13:59"
   },
   {
-    "nome": "Dragao",
-    "_id": 8083,
-    "img": 8083,
-    "imgUrl": "https://www.passalaco.com.br/img/8083.jpg",
-    "categoria": 12,
-    "categoriaNome": "Halloween",
-    "sexo": "Feminina",
-    "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
-  },
-  {
     "nome": "Dragão",
     "_id": 8466,
     "img": 8466,
@@ -15619,6 +15624,18 @@
     "sexo": "Masculina",
     "tipo": "Infantil",
     "criadoEm": "2026-07-27 11:13:59"
+  },
+  {
+    "nome": "Dragao Não Esta Com Asa Mais, Valor 150.00 Com Capa",
+    "_id": 8083,
+    "img": 8083,
+    "imgUrl": "https://www.passalaco.com.br/img/8083.jpg",
+    "categoria": 12,
+    "categoriaNome": "Halloween",
+    "sexo": "Feminina",
+    "tipo": "Adulta",
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Duende",
@@ -16263,15 +16280,15 @@
   },
   {
     "nome": "Espanhola",
-    "_id": 3887,
-    "img": 3887,
-    "imgUrl": "https://www.passalaco.com.br/img/3887.jpg",
+    "_id": 4745,
+    "img": 4745,
+    "imgUrl": "https://www.passalaco.com.br/img/4745.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Espanhola",
@@ -16297,17 +16314,6 @@
   },
   {
     "nome": "Espanhola",
-    "_id": 6904,
-    "img": 6904,
-    "imgUrl": "https://www.passalaco.com.br/img/6904.jpg",
-    "categoria": 0,
-    "categoriaNome": "Outras",
-    "sexo": "Feminina",
-    "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
-  },
-  {
-    "nome": "Espanhola",
     "_id": 7775,
     "img": 7775,
     "imgUrl": "https://www.passalaco.com.br/img/7775.jpg",
@@ -16316,6 +16322,18 @@
     "sexo": "Feminina",
     "tipo": "Infantil",
     "criadoEm": "2026-07-27 11:13:59"
+  },
+  {
+    "nome": "Espanhola",
+    "_id": 3100,
+    "img": 3100,
+    "imgUrl": "https://www.passalaco.com.br/img/3100.jpg",
+    "categoria": 0,
+    "categoriaNome": "Outras",
+    "sexo": "Feminina",
+    "tipo": "Infantil",
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Espanhola",
@@ -16539,15 +16557,15 @@
   },
   {
     "nome": "Esqueleto",
-    "_id": 3750,
-    "img": 3750,
-    "imgUrl": "https://www.passalaco.com.br/img/3750.jpg",
+    "_id": 3751,
+    "img": 3751,
+    "imgUrl": "https://www.passalaco.com.br/img/3751.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Esqueleto",
@@ -16562,39 +16580,39 @@
   },
   {
     "nome": "Esqueleto",
-    "_id": 7748,
-    "img": 7748,
-    "imgUrl": "https://www.passalaco.com.br/img/7748.jpg",
+    "_id": 6240,
+    "img": 6240,
+    "imgUrl": "https://www.passalaco.com.br/img/6240.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Esqueleto",
-    "_id": 2214,
-    "img": 2214,
-    "imgUrl": "https://www.passalaco.com.br/img/2214.jpg",
+    "_id": 8388,
+    "img": 8388,
+    "imgUrl": "https://www.passalaco.com.br/img/8388.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Esqueleto",
-    "_id": 3737,
-    "img": 3737,
-    "imgUrl": "https://www.passalaco.com.br/img/3737.jpg",
+    "_id": 6100,
+    "img": 6100,
+    "imgUrl": "https://www.passalaco.com.br/img/6100.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Esqueleto",
@@ -16823,12 +16841,12 @@
     "_id": 9631,
     "img": 9631,
     "imgUrl": "https://www.passalaco.com.br/img/9631.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 12,
+    "categoriaNome": "Halloween",
     "sexo": "Masculina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Ezio Auditore",
@@ -17841,15 +17859,15 @@
   },
   {
     "nome": "Frankie Stein",
-    "_id": 8900,
-    "img": 8900,
-    "imgUrl": "https://www.passalaco.com.br/img/8900.jpg",
+    "_id": 8901,
+    "img": 8901,
+    "imgUrl": "https://www.passalaco.com.br/img/8901.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Frankstein",
@@ -17919,15 +17937,15 @@
   },
   {
     "nome": "Fred",
-    "_id": 4989,
-    "img": 4989,
-    "imgUrl": "https://www.passalaco.com.br/img/4989.jpg",
+    "_id": 636,
+    "img": 636,
+    "imgUrl": "https://www.passalaco.com.br/img/636.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Fred",
@@ -18030,15 +18048,15 @@
   },
   {
     "nome": "Fred Krugger",
-    "_id": 9300,
-    "img": 9300,
-    "imgUrl": "https://www.passalaco.com.br/img/9300.jpg",
+    "_id": 9298,
+    "img": 9298,
+    "imgUrl": "https://www.passalaco.com.br/img/9298.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Fred Krugger",
@@ -18197,14 +18215,15 @@
   },
   {
     "nome": "Galo",
-    "_id": 2288,
-    "img": 2288,
-    "imgUrl": "https://www.passalaco.com.br/img/2288.jpg",
+    "_id": 2697,
+    "img": 2697,
+    "imgUrl": "https://www.passalaco.com.br/img/2697.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Galo Doido",
@@ -18505,6 +18524,18 @@
   },
   {
     "nome": "Gaucha",
+    "_id": 9858,
+    "img": 9858,
+    "imgUrl": "https://www.passalaco.com.br/img/9858.jpg",
+    "categoria": 0,
+    "categoriaNome": "Outras",
+    "sexo": "Masculina",
+    "tipo": "Infantil",
+    "criadoEm": "2026-10-29 11:20:33",
+    "atualizadoEm": "2026-12-18 13:00:24"
+  },
+  {
+    "nome": "Gaucha",
     "_id": 6737,
     "img": 6737,
     "imgUrl": "https://www.passalaco.com.br/img/6737.jpg",
@@ -18516,26 +18547,15 @@
   },
   {
     "nome": "Gaucha",
-    "_id": 7824,
-    "img": 7824,
-    "imgUrl": "https://www.passalaco.com.br/img/7824.jpg",
-    "categoria": 1005,
-    "categoriaNome": "Paises",
-    "sexo": "Feminina",
-    "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
-  },
-  {
-    "nome": "Gaucha",
-    "_id": 9853,
-    "img": 9853,
-    "imgUrl": "https://www.passalaco.com.br/img/9853.jpg",
+    "_id": 9918,
+    "img": 9918,
+    "imgUrl": "https://www.passalaco.com.br/img/9918.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Gaucha",
@@ -18572,15 +18592,15 @@
   },
   {
     "nome": "Gaucho",
-    "_id": 9858,
-    "img": 9858,
-    "imgUrl": "https://www.passalaco.com.br/img/9858.jpg",
+    "_id": 9885,
+    "img": 9885,
+    "imgUrl": "https://www.passalaco.com.br/img/9885.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Gaucho",
@@ -18595,15 +18615,15 @@
   },
   {
     "nome": "Gaucho",
-    "_id": 9843,
-    "img": 9843,
-    "imgUrl": "https://www.passalaco.com.br/img/9843.jpg",
+    "_id": 9893,
+    "img": 9893,
+    "imgUrl": "https://www.passalaco.com.br/img/9893.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Gemeos da Alice",
@@ -18997,11 +19017,12 @@
     "_id": 10097,
     "img": 10097,
     "imgUrl": "https://www.passalaco.com.br/img/10097.jpg",
-    "categoria": 15,
-    "categoriaNome": "Natalinas",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Guarda",
@@ -19546,15 +19567,15 @@
   },
   {
     "nome": "Harry Potter Hermione",
-    "_id": 8516,
-    "img": 8516,
-    "imgUrl": "https://www.passalaco.com.br/img/8516.jpg",
+    "_id": 8515,
+    "img": 8515,
+    "imgUrl": "https://www.passalaco.com.br/img/8515.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Harry Potter Hermione",
@@ -19591,15 +19612,15 @@
   },
   {
     "nome": "Harry Potter Hermione",
-    "_id": 4442,
-    "img": 4442,
-    "imgUrl": "https://www.passalaco.com.br/img/4442.jpg",
+    "_id": 4443,
+    "img": 4443,
+    "imgUrl": "https://www.passalaco.com.br/img/4443.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Harry Potter Hermione",
@@ -19879,15 +19900,15 @@
   },
   {
     "nome": "Homem Aranha",
-    "_id": 9076,
-    "img": 9076,
-    "imgUrl": "https://www.passalaco.com.br/img/9076.jpg",
+    "_id": 9075,
+    "img": 9075,
+    "imgUrl": "https://www.passalaco.com.br/img/9075.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
-    "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "tipo": "Adulta",
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Homem Aranha",
@@ -20225,15 +20246,15 @@
   },
   {
     "nome": "Homem de Ferro",
-    "_id": 4026,
-    "img": 4026,
-    "imgUrl": "https://www.passalaco.com.br/img/4026.jpg",
+    "_id": 4036,
+    "img": 4036,
+    "imgUrl": "https://www.passalaco.com.br/img/4036.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Homem de Ferro",
@@ -20248,15 +20269,15 @@
   },
   {
     "nome": "Homem de Lata Magico de Oz",
-    "_id": 4574,
-    "img": 4574,
-    "imgUrl": "https://www.passalaco.com.br/img/4574.jpg",
+    "_id": 4575,
+    "img": 4575,
+    "imgUrl": "https://www.passalaco.com.br/img/4575.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Homem de Lata Magico de Oz",
@@ -20848,15 +20869,15 @@
   },
   {
     "nome": "Indio",
-    "_id": 8447,
-    "img": 8447,
-    "imgUrl": "https://www.passalaco.com.br/img/8447.jpg",
+    "_id": 8345,
+    "img": 8345,
+    "imgUrl": "https://www.passalaco.com.br/img/8345.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Indio",
@@ -21030,12 +21051,12 @@
     "_id": 10174,
     "img": 10174,
     "imgUrl": "https://www.passalaco.com.br/img/10174.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
-    "sexo": "Feminina",
+    "categoria": 2130,
+    "categoriaNome": "Halloween Infantil",
+    "sexo": "Masculina",
     "tipo": "Infantil",
     "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "It a Coisa",
@@ -21227,14 +21248,15 @@
   },
   {
     "nome": "Jack Sparrow",
-    "_id": 7657,
-    "img": 7657,
-    "imgUrl": "https://www.passalaco.com.br/img/7657.jpg",
+    "_id": 7659,
+    "img": 7659,
+    "imgUrl": "https://www.passalaco.com.br/img/7659.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Jack Sparrow",
@@ -21415,15 +21437,15 @@
   },
   {
     "nome": "Jaqueta",
-    "_id": 4386,
-    "img": 4386,
-    "imgUrl": "https://www.passalaco.com.br/img/4386.jpg",
+    "_id": 6556,
+    "img": 6556,
+    "imgUrl": "https://www.passalaco.com.br/img/6556.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Jaqueta, Calça e Chapeu",
@@ -21537,15 +21559,15 @@
   },
   {
     "nome": "Jasmine",
-    "_id": 6827,
-    "img": 6827,
-    "imgUrl": "https://www.passalaco.com.br/img/6827.jpg",
+    "_id": 6390,
+    "img": 6390,
+    "imgUrl": "https://www.passalaco.com.br/img/6390.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Jasmine",
@@ -21696,12 +21718,12 @@
     "_id": 6875,
     "img": 6875,
     "imgUrl": "https://www.passalaco.com.br/img/6875.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 697,
+    "categoriaNome": "Filmes/TV",
     "sexo": "Masculina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Jason",
@@ -27090,15 +27112,15 @@
   },
   {
     "nome": "Kiko",
-    "_id": 2852,
-    "img": 2852,
-    "imgUrl": "https://www.passalaco.com.br/img/2852.jpg",
+    "_id": 3054,
+    "img": 3054,
+    "imgUrl": "https://www.passalaco.com.br/img/3054.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Kiko",
@@ -27212,15 +27234,15 @@
   },
   {
     "nome": "La Casa de Papel",
-    "_id": 7352,
-    "img": 7352,
-    "imgUrl": "https://www.passalaco.com.br/img/7352.jpg",
+    "_id": 7558,
+    "img": 7558,
+    "imgUrl": "https://www.passalaco.com.br/img/7558.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
-    "sexo": "Masculina",
+    "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "La Casa de Papel",
@@ -27578,15 +27600,15 @@
   },
   {
     "nome": "Lanterna Verde",
-    "_id": 7907,
-    "img": 7907,
-    "imgUrl": "https://www.passalaco.com.br/img/7907.jpg",
+    "_id": 7906,
+    "img": 7906,
+    "imgUrl": "https://www.passalaco.com.br/img/7906.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Lanterna Verde",
@@ -27657,15 +27679,15 @@
   },
   {
     "nome": "Lanterninha",
-    "_id": 792,
-    "img": 792,
-    "imgUrl": "https://www.passalaco.com.br/img/792.jpg",
+    "_id": 791,
+    "img": 791,
+    "imgUrl": "https://www.passalaco.com.br/img/791.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Lara Croft",
@@ -28421,15 +28443,15 @@
   },
   {
     "nome": "Macaco",
-    "_id": 5057,
-    "img": 5057,
-    "imgUrl": "https://www.passalaco.com.br/img/5057.jpg",
+    "_id": 4716,
+    "img": 4716,
+    "imgUrl": "https://www.passalaco.com.br/img/4716.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
-    "sexo": "Masculina",
+    "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Macaco",
@@ -28986,15 +29008,15 @@
     "_id": 9570,
     "img": 9570,
     "imgUrl": "https://www.passalaco.com.br/img/9570.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 1617,
+    "categoriaNome": "Plus Size",
     "sexo": "Masculina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
-    "nome": "Mago",
+    "nome": "Mago Com a Máscara e Chapéu",
     "_id": 8412,
     "img": 8412,
     "imgUrl": "https://www.passalaco.com.br/img/8412.jpg",
@@ -29002,7 +29024,8 @@
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Malandro",
@@ -29097,12 +29120,12 @@
     "_id": 8843,
     "img": 8843,
     "imgUrl": "https://www.passalaco.com.br/img/8843.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 697,
+    "categoriaNome": "Filmes/TV",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Malevola",
@@ -29172,39 +29195,52 @@
     "atualizadoEm": "2026-10-19 09:53:45"
   },
   {
+    "nome": "Malevola Com Capa",
+    "_id": 7135,
+    "img": 7135,
+    "imgUrl": "https://www.passalaco.com.br/img/7135.jpg",
+    "categoria": 0,
+    "categoriaNome": "Outras",
+    "sexo": "Feminina",
+    "tipo": "Adulta",
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
+  },
+  {
     "nome": "Malévola Luxo",
     "_id": 10441,
     "img": 10441,
     "imgUrl": "https://www.passalaco.com.br/img/10441.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 12,
+    "categoriaNome": "Halloween",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Mama Gothel",
     "_id": 9940,
     "img": 9940,
     "imgUrl": "https://www.passalaco.com.br/img/9940.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 697,
+    "categoriaNome": "Filmes/TV",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Mamae Noel",
     "_id": 8930,
     "img": 8930,
     "imgUrl": "https://www.passalaco.com.br/img/8930.jpg",
-    "categoria": 15,
-    "categoriaNome": "Natalinas",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Mamae Noel",
@@ -29252,14 +29288,15 @@
   },
   {
     "nome": "Mamae Noel",
-    "_id": 2511,
-    "img": 2511,
-    "imgUrl": "https://www.passalaco.com.br/img/2511.jpg",
+    "_id": 7794,
+    "img": 7794,
+    "imgUrl": "https://www.passalaco.com.br/img/7794.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Mamae Noel",
@@ -29296,6 +29333,30 @@
   },
   {
     "nome": "Mamae Noel",
+    "_id": 8681,
+    "img": 8681,
+    "imgUrl": "https://www.passalaco.com.br/img/8681.jpg",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
+    "sexo": "Feminina",
+    "tipo": "Infantil",
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
+  },
+  {
+    "nome": "Mamae Noel",
+    "_id": 8679,
+    "img": 8679,
+    "imgUrl": "https://www.passalaco.com.br/img/8679.jpg",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
+    "sexo": "Feminina",
+    "tipo": "Infantil",
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
+  },
+  {
+    "nome": "Mamae Noel",
     "_id": 9668,
     "img": 9668,
     "imgUrl": "https://www.passalaco.com.br/img/9668.jpg",
@@ -29310,11 +29371,12 @@
     "_id": 9688,
     "img": 9688,
     "imgUrl": "https://www.passalaco.com.br/img/9688.jpg",
-    "categoria": 15,
-    "categoriaNome": "Natalinas",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Mamãe Noel",
@@ -29366,22 +29428,24 @@
     "_id": 8917,
     "img": 8917,
     "imgUrl": "https://www.passalaco.com.br/img/8917.jpg",
-    "categoria": 15,
-    "categoriaNome": "Natalinas",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Mamae Noel Luxo",
     "_id": 9667,
     "img": 9667,
     "imgUrl": "https://www.passalaco.com.br/img/9667.jpg",
-    "categoria": 15,
-    "categoriaNome": "Natalinas",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Mamae Noel Luxo",
@@ -29652,15 +29716,15 @@
   },
   {
     "nome": "Maria Bonita Saia",
-    "_id": 7052,
-    "img": 7052,
-    "imgUrl": "https://www.passalaco.com.br/img/7052.jpg",
+    "_id": 7050,
+    "img": 7050,
+    "imgUrl": "https://www.passalaco.com.br/img/7050.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Marilyn Monroe",
@@ -29908,15 +29972,15 @@
   },
   {
     "nome": "Marinheiro",
-    "_id": 8127,
-    "img": 8127,
-    "imgUrl": "https://www.passalaco.com.br/img/8127.jpg",
+    "_id": 8126,
+    "img": 8126,
+    "imgUrl": "https://www.passalaco.com.br/img/8126.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Marinheiro",
@@ -29997,14 +30061,15 @@
   },
   {
     "nome": "Mario",
-    "_id": 4723,
-    "img": 4723,
-    "imgUrl": "https://www.passalaco.com.br/img/4723.jpg",
+    "_id": 8238,
+    "img": 8238,
+    "imgUrl": "https://www.passalaco.com.br/img/8238.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Mario",
@@ -31622,15 +31687,15 @@
   },
   {
     "nome": "Menina Pirata",
-    "_id": 4394,
-    "img": 4394,
-    "imgUrl": "https://www.passalaco.com.br/img/4394.jpg",
+    "_id": 2451,
+    "img": 2451,
+    "imgUrl": "https://www.passalaco.com.br/img/2451.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Menina Pirata",
@@ -31960,12 +32025,12 @@
     "_id": 9640,
     "img": 9640,
     "imgUrl": "https://www.passalaco.com.br/img/9640.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 12,
+    "categoriaNome": "Halloween",
     "sexo": "Masculina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Mickey",
@@ -32046,15 +32111,15 @@
   },
   {
     "nome": "Minions",
-    "_id": 5946,
-    "img": 5946,
-    "imgUrl": "https://www.passalaco.com.br/img/5946.jpg",
+    "_id": 6233,
+    "img": 6233,
+    "imgUrl": "https://www.passalaco.com.br/img/6233.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Minions",
@@ -32102,27 +32167,27 @@
   },
   {
     "nome": "Minions",
-    "_id": 5996,
-    "img": 5996,
-    "imgUrl": "https://www.passalaco.com.br/img/5996.jpg",
+    "_id": 6152,
+    "img": 6152,
+    "imgUrl": "https://www.passalaco.com.br/img/6152.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Minions",
-    "_id": 5955,
-    "img": 5955,
-    "imgUrl": "https://www.passalaco.com.br/img/5955.jpg",
+    "_id": 5954,
+    "img": 5954,
+    "imgUrl": "https://www.passalaco.com.br/img/5954.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Minions",
@@ -32745,15 +32810,15 @@
   },
   {
     "nome": "Morte",
-    "_id": 4505,
-    "img": 4505,
-    "imgUrl": "https://www.passalaco.com.br/img/4505.jpg",
+    "_id": 921,
+    "img": 921,
+    "imgUrl": "https://www.passalaco.com.br/img/921.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Morte",
@@ -32847,15 +32912,15 @@
   },
   {
     "nome": "Morticia",
-    "_id": 9301,
-    "img": 9301,
-    "imgUrl": "https://www.passalaco.com.br/img/9301.jpg",
+    "_id": 9263,
+    "img": 9263,
+    "imgUrl": "https://www.passalaco.com.br/img/9263.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Morticia",
@@ -32958,15 +33023,15 @@
   },
   {
     "nome": "Mosquito da Dengue",
-    "_id": 3733,
-    "img": 3733,
-    "imgUrl": "https://www.passalaco.com.br/img/3733.jpg",
+    "_id": 3732,
+    "img": 3732,
+    "imgUrl": "https://www.passalaco.com.br/img/3732.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Mosquito da Dengue",
@@ -33193,15 +33258,15 @@
   },
   {
     "nome": "Mulher Gato",
-    "_id": 8031,
-    "img": 8031,
-    "imgUrl": "https://www.passalaco.com.br/img/8031.jpg",
+    "_id": 9065,
+    "img": 9065,
+    "imgUrl": "https://www.passalaco.com.br/img/9065.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Mulher Gato",
@@ -33315,15 +33380,15 @@
   },
   {
     "nome": "Mulher Maravilha",
-    "_id": 7702,
-    "img": 7702,
-    "imgUrl": "https://www.passalaco.com.br/img/7702.jpg",
+    "_id": 7893,
+    "img": 7893,
+    "imgUrl": "https://www.passalaco.com.br/img/7893.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Mulher Maravilha",
@@ -33437,15 +33502,15 @@
   },
   {
     "nome": "Mumia",
-    "_id": 9327,
-    "img": 9327,
-    "imgUrl": "https://www.passalaco.com.br/img/9327.jpg",
+    "_id": 9328,
+    "img": 9328,
+    "imgUrl": "https://www.passalaco.com.br/img/9328.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Mumia",
@@ -33515,15 +33580,15 @@
   },
   {
     "nome": "Narizinho",
-    "_id": 953,
-    "img": 953,
-    "imgUrl": "https://www.passalaco.com.br/img/953.jpg",
+    "_id": 952,
+    "img": 952,
+    "imgUrl": "https://www.passalaco.com.br/img/952.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Narizinho",
@@ -33560,15 +33625,15 @@
   },
   {
     "nome": "Naruto",
-    "_id": 8721,
-    "img": 8721,
-    "imgUrl": "https://www.passalaco.com.br/img/8721.jpg",
+    "_id": 8719,
+    "img": 8719,
+    "imgUrl": "https://www.passalaco.com.br/img/8719.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Nega Maluca",
@@ -33705,15 +33770,15 @@
   },
   {
     "nome": "Ninja",
-    "_id": 4967,
-    "img": 4967,
-    "imgUrl": "https://www.passalaco.com.br/img/4967.jpg",
+    "_id": 4925,
+    "img": 4925,
+    "imgUrl": "https://www.passalaco.com.br/img/4925.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Ninja",
@@ -34347,15 +34412,15 @@
   },
   {
     "nome": "Noivo Cadaver",
-    "_id": 7720,
-    "img": 7720,
-    "imgUrl": "https://www.passalaco.com.br/img/7720.jpg",
+    "_id": 9553,
+    "img": 9553,
+    "imgUrl": "https://www.passalaco.com.br/img/9553.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Noivo Montado",
@@ -34856,15 +34921,15 @@
   },
   {
     "nome": "Pablo",
-    "_id": 997,
-    "img": 997,
-    "imgUrl": "https://www.passalaco.com.br/img/997.jpg",
+    "_id": 3657,
+    "img": 3657,
+    "imgUrl": "https://www.passalaco.com.br/img/3657.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Padre",
@@ -34956,15 +35021,15 @@
   },
   {
     "nome": "Padre",
-    "_id": 3514,
-    "img": 3514,
-    "imgUrl": "https://www.passalaco.com.br/img/3514.jpg",
+    "_id": 7569,
+    "img": 7569,
+    "imgUrl": "https://www.passalaco.com.br/img/7569.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Padre",
@@ -35616,12 +35681,12 @@
     "_id": 8884,
     "img": 8884,
     "imgUrl": "https://www.passalaco.com.br/img/8884.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 12,
+    "categoriaNome": "Halloween",
     "sexo": "Masculina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Palhaço Assassino",
@@ -35636,15 +35701,27 @@
   },
   {
     "nome": "Palhaço Assassino",
+    "_id": 10447,
+    "img": 10447,
+    "imgUrl": "https://www.passalaco.com.br/img/10447.jpg",
+    "categoria": 0,
+    "categoriaNome": "Outras",
+    "sexo": "Masculina",
+    "tipo": "Adulta",
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
+  },
+  {
+    "nome": "Palhaço Assassino",
     "_id": 10044,
     "img": 10044,
     "imgUrl": "https://www.passalaco.com.br/img/10044.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 12,
+    "categoriaNome": "Halloween",
     "sexo": "Masculina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Palhaço Assassino",
@@ -35692,15 +35769,15 @@
   },
   {
     "nome": "Panico",
-    "_id": 1090,
-    "img": 1090,
-    "imgUrl": "https://www.passalaco.com.br/img/1090.jpg",
+    "_id": 1087,
+    "img": 1087,
+    "imgUrl": "https://www.passalaco.com.br/img/1087.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
-    "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "tipo": "Infantil",
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Panico",
@@ -35715,15 +35792,15 @@
   },
   {
     "nome": "Panico",
-    "_id": 3995,
-    "img": 3995,
-    "imgUrl": "https://www.passalaco.com.br/img/3995.jpg",
+    "_id": 1078,
+    "img": 1078,
+    "imgUrl": "https://www.passalaco.com.br/img/1078.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Pantera Negra",
@@ -35738,15 +35815,15 @@
   },
   {
     "nome": "Pantera Negra",
-    "_id": 8274,
-    "img": 8274,
-    "imgUrl": "https://www.passalaco.com.br/img/8274.jpg",
+    "_id": 8275,
+    "img": 8275,
+    "imgUrl": "https://www.passalaco.com.br/img/8275.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Pantera Negra",
@@ -35794,27 +35871,27 @@
   },
   {
     "nome": "Papai Noel",
-    "_id": 9711,
-    "img": 9711,
-    "imgUrl": "https://www.passalaco.com.br/img/9711.jpg",
+    "_id": 9703,
+    "img": 9703,
+    "imgUrl": "https://www.passalaco.com.br/img/9703.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Papai Noel",
-    "_id": 9709,
-    "img": 9709,
-    "imgUrl": "https://www.passalaco.com.br/img/9709.jpg",
+    "_id": 9715,
+    "img": 9715,
+    "imgUrl": "https://www.passalaco.com.br/img/9715.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Papai Noel",
@@ -35851,15 +35928,15 @@
   },
   {
     "nome": "Papai Noel",
-    "_id": 9717,
-    "img": 9717,
-    "imgUrl": "https://www.passalaco.com.br/img/9717.jpg",
+    "_id": 9720,
+    "img": 9720,
+    "imgUrl": "https://www.passalaco.com.br/img/9720.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Papai Noel",
@@ -35885,26 +35962,27 @@
   },
   {
     "nome": "Papai Noel Luxo",
-    "_id": 9719,
-    "img": 9719,
-    "imgUrl": "https://www.passalaco.com.br/img/9719.jpg",
+    "_id": 9712,
+    "img": 9712,
+    "imgUrl": "https://www.passalaco.com.br/img/9712.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Papai Noel Luxo",
     "_id": 5458,
     "img": 5458,
     "imgUrl": "https://www.passalaco.com.br/img/5458.jpg",
-    "categoria": 15,
-    "categoriaNome": "Natalinas",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Papai Noel Luxo",
@@ -35933,22 +36011,24 @@
     "_id": 2412,
     "img": 2412,
     "imgUrl": "https://www.passalaco.com.br/img/2412.jpg",
-    "categoria": 15,
-    "categoriaNome": "Natalinas",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Papai Noel Luxo",
     "_id": 9333,
     "img": 9333,
     "imgUrl": "https://www.passalaco.com.br/img/9333.jpg",
-    "categoria": 15,
-    "categoriaNome": "Natalinas",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Papai Noel Luxo",
@@ -35977,22 +36057,24 @@
     "_id": 9678,
     "img": 9678,
     "imgUrl": "https://www.passalaco.com.br/img/9678.jpg",
-    "categoria": 15,
-    "categoriaNome": "Natalinas",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Papai Noel Luxo Vinho",
     "_id": 9669,
     "img": 9669,
     "imgUrl": "https://www.passalaco.com.br/img/9669.jpg",
-    "categoria": 15,
-    "categoriaNome": "Natalinas",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Papai Noel Super Luxo",
@@ -36018,15 +36100,15 @@
   },
   {
     "nome": "Papai Noel Super Luxo",
-    "_id": 10095,
-    "img": 10095,
-    "imgUrl": "https://www.passalaco.com.br/img/10095.jpg",
+    "_id": 10099,
+    "img": 10099,
+    "imgUrl": "https://www.passalaco.com.br/img/10099.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Papai Noel Super Luxo",
@@ -36044,22 +36126,24 @@
     "_id": 10091,
     "img": 10091,
     "imgUrl": "https://www.passalaco.com.br/img/10091.jpg",
-    "categoria": 15,
-    "categoriaNome": "Natalinas",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Papai Noel Super Luxo",
     "_id": 10087,
     "img": 10087,
     "imgUrl": "https://www.passalaco.com.br/img/10087.jpg",
-    "categoria": 15,
-    "categoriaNome": "Natalinas",
+    "categoria": 3,
+    "categoriaNome": "Vitrine",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Paquita",
@@ -36129,6 +36213,18 @@
   },
   {
     "nome": "Paquita",
+    "_id": 10254,
+    "img": 10254,
+    "imgUrl": "https://www.passalaco.com.br/img/10254.jpg",
+    "categoria": 0,
+    "categoriaNome": "Outras",
+    "sexo": "Feminina",
+    "tipo": "Adulta",
+    "criadoEm": "2026-10-19 09:53:45",
+    "atualizadoEm": "2026-12-18 13:00:24"
+  },
+  {
+    "nome": "Paquita",
     "_id": 9356,
     "img": 9356,
     "imgUrl": "https://www.passalaco.com.br/img/9356.jpg",
@@ -36139,28 +36235,28 @@
     "criadoEm": "2026-07-27 11:13:59"
   },
   {
-    "nome": "Paquita Confecção",
-    "_id": 10254,
-    "img": 10254,
-    "imgUrl": "https://www.passalaco.com.br/img/10254.jpg",
+    "nome": "Paquita",
+    "_id": 10256,
+    "img": 10256,
+    "imgUrl": "https://www.passalaco.com.br/img/10256.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Paquita Confecção",
-    "_id": 10255,
-    "img": 10255,
-    "imgUrl": "https://www.passalaco.com.br/img/10255.jpg",
+    "_id": 10257,
+    "img": 10257,
+    "imgUrl": "https://www.passalaco.com.br/img/10257.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Passaro",
@@ -36543,15 +36639,15 @@
   },
   {
     "nome": "Pedrita",
-    "_id": 1111,
-    "img": 1111,
-    "imgUrl": "https://www.passalaco.com.br/img/1111.jpg",
+    "_id": 1116,
+    "img": 1116,
+    "imgUrl": "https://www.passalaco.com.br/img/1116.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Pedrita",
@@ -37131,15 +37227,15 @@
   },
   {
     "nome": "Peter Pan",
-    "_id": 6220,
-    "img": 6220,
-    "imgUrl": "https://www.passalaco.com.br/img/6220.jpg",
+    "_id": 6221,
+    "img": 6221,
+    "imgUrl": "https://www.passalaco.com.br/img/6221.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Peter Pan",
@@ -37255,15 +37351,15 @@
   },
   {
     "nome": "Pikachu",
-    "_id": 6515,
-    "img": 6515,
-    "imgUrl": "https://www.passalaco.com.br/img/6515.jpg",
+    "_id": 6524,
+    "img": 6524,
+    "imgUrl": "https://www.passalaco.com.br/img/6524.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Piloto",
@@ -37388,15 +37484,15 @@
   },
   {
     "nome": "Piloto Ayrton Senna",
-    "_id": 10365,
-    "img": 10365,
-    "imgUrl": "https://www.passalaco.com.br/img/10365.jpg",
+    "_id": 10366,
+    "img": 10366,
+    "imgUrl": "https://www.passalaco.com.br/img/10366.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Piloto Ayrton Senna",
@@ -37434,15 +37530,15 @@
   },
   {
     "nome": "Pinoquio",
-    "_id": 5338,
-    "img": 5338,
-    "imgUrl": "https://www.passalaco.com.br/img/5338.jpg",
+    "_id": 5339,
+    "img": 5339,
+    "imgUrl": "https://www.passalaco.com.br/img/5339.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Pinoquio",
@@ -37589,14 +37685,15 @@
   },
   {
     "nome": "Pirata",
-    "_id": 8368,
-    "img": 8368,
-    "imgUrl": "https://www.passalaco.com.br/img/8368.jpg",
+    "_id": 7993,
+    "img": 7993,
+    "imgUrl": "https://www.passalaco.com.br/img/7993.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Pirata",
@@ -37820,15 +37917,15 @@
   },
   {
     "nome": "Piu Piu",
-    "_id": 1167,
-    "img": 1167,
-    "imgUrl": "https://www.passalaco.com.br/img/1167.jpg",
+    "_id": 2289,
+    "img": 2289,
+    "imgUrl": "https://www.passalaco.com.br/img/2289.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Pocahontas",
@@ -38420,15 +38517,15 @@
   },
   {
     "nome": "Power Rangers",
-    "_id": 1190,
-    "img": 1190,
-    "imgUrl": "https://www.passalaco.com.br/img/1190.jpg",
+    "_id": 1192,
+    "img": 1192,
+    "imgUrl": "https://www.passalaco.com.br/img/1192.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Power Rangers",
@@ -38443,15 +38540,15 @@
   },
   {
     "nome": "Power Rangers",
-    "_id": 1186,
-    "img": 1186,
-    "imgUrl": "https://www.passalaco.com.br/img/1186.jpg",
+    "_id": 1185,
+    "img": 1185,
+    "imgUrl": "https://www.passalaco.com.br/img/1185.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Power Rangers",
@@ -38466,15 +38563,15 @@
   },
   {
     "nome": "Power Rangers",
-    "_id": 5960,
-    "img": 5960,
-    "imgUrl": "https://www.passalaco.com.br/img/5960.jpg",
+    "_id": 5961,
+    "img": 5961,
+    "imgUrl": "https://www.passalaco.com.br/img/5961.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Power Rangers",
@@ -38645,15 +38742,15 @@
   },
   {
     "nome": "Presidiario",
-    "_id": 8499,
-    "img": 8499,
-    "imgUrl": "https://www.passalaco.com.br/img/8499.jpg",
+    "_id": 8501,
+    "img": 8501,
+    "imgUrl": "https://www.passalaco.com.br/img/8501.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Presidiario",
@@ -38713,32 +38810,21 @@
   },
   {
     "nome": "Presidiário",
-    "_id": 9760,
-    "img": 9760,
-    "imgUrl": "https://www.passalaco.com.br/img/9760.jpg",
+    "_id": 9759,
+    "img": 9759,
+    "imgUrl": "https://www.passalaco.com.br/img/9759.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Primavera",
     "_id": 10026,
     "img": 10026,
     "imgUrl": "https://www.passalaco.com.br/img/10026.jpg",
-    "categoria": 0,
-    "categoriaNome": "Outras",
-    "sexo": "Feminina",
-    "tipo": "Infantil",
-    "criadoEm": "2026-07-27 11:13:59"
-  },
-  {
-    "nome": "Princesa",
-    "_id": 2299,
-    "img": 2299,
-    "imgUrl": "https://www.passalaco.com.br/img/2299.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
@@ -38921,6 +39007,18 @@
     "sexo": "Feminina",
     "tipo": "Infantil",
     "criadoEm": "2026-07-27 11:13:59"
+  },
+  {
+    "nome": "Princesa Aurora",
+    "_id": 2299,
+    "img": 2299,
+    "imgUrl": "https://www.passalaco.com.br/img/2299.jpg",
+    "categoria": 0,
+    "categoriaNome": "Outras",
+    "sexo": "Feminina",
+    "tipo": "Infantil",
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Princesa Cristal",
@@ -39553,6 +39651,18 @@
   },
   {
     "nome": "Rainha",
+    "_id": 7824,
+    "img": 7824,
+    "imgUrl": "https://www.passalaco.com.br/img/7824.jpg",
+    "categoria": 1005,
+    "categoriaNome": "Paises",
+    "sexo": "Feminina",
+    "tipo": "Adulta",
+    "criadoEm": "2026-07-27 11:13:59",
+    "atualizadoEm": "2026-12-18 13:00:24"
+  },
+  {
+    "nome": "Rainha",
     "_id": 7535,
     "img": 7535,
     "imgUrl": "https://www.passalaco.com.br/img/7535.jpg",
@@ -39663,15 +39773,15 @@
   },
   {
     "nome": "Rainha de Copas",
-    "_id": 9154,
-    "img": 9154,
-    "imgUrl": "https://www.passalaco.com.br/img/9154.jpg",
+    "_id": 8396,
+    "img": 8396,
+    "imgUrl": "https://www.passalaco.com.br/img/8396.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Rainha de Copas",
@@ -39697,15 +39807,15 @@
   },
   {
     "nome": "Rainha de Copas",
-    "_id": 4764,
-    "img": 4764,
-    "imgUrl": "https://www.passalaco.com.br/img/4764.jpg",
+    "_id": 5145,
+    "img": 5145,
+    "imgUrl": "https://www.passalaco.com.br/img/5145.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Rainha de Copas",
@@ -40184,14 +40294,15 @@
   },
   {
     "nome": "Rato",
-    "_id": 3841,
-    "img": 3841,
-    "imgUrl": "https://www.passalaco.com.br/img/3841.jpg",
+    "_id": 2295,
+    "img": 2295,
+    "imgUrl": "https://www.passalaco.com.br/img/2295.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Rato",
@@ -40574,15 +40685,15 @@
   },
   {
     "nome": "Robin",
-    "_id": 5536,
-    "img": 5536,
-    "imgUrl": "https://www.passalaco.com.br/img/5536.jpg",
+    "_id": 5537,
+    "img": 5537,
+    "imgUrl": "https://www.passalaco.com.br/img/5537.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Robin",
@@ -40675,15 +40786,15 @@
   },
   {
     "nome": "Robin Hood",
-    "_id": 6643,
-    "img": 6643,
-    "imgUrl": "https://www.passalaco.com.br/img/6643.jpg",
+    "_id": 4739,
+    "img": 4739,
+    "imgUrl": "https://www.passalaco.com.br/img/4739.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Robin Hood",
@@ -41396,15 +41507,15 @@
   },
   {
     "nome": "Saia Tule",
-    "_id": 6887,
-    "img": 6887,
-    "imgUrl": "https://www.passalaco.com.br/img/6887.jpg",
+    "_id": 7321,
+    "img": 7321,
+    "imgUrl": "https://www.passalaco.com.br/img/7321.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Saia Tule",
@@ -41463,15 +41574,15 @@
   },
   {
     "nome": "Sambista",
-    "_id": 5645,
-    "img": 5645,
-    "imgUrl": "https://www.passalaco.com.br/img/5645.jpg",
+    "_id": 5646,
+    "img": 5646,
+    "imgUrl": "https://www.passalaco.com.br/img/5646.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
-    "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "tipo": "Infantil",
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Sambista",
@@ -41574,15 +41685,15 @@
   },
   {
     "nome": "Sapinha",
-    "_id": 4650,
-    "img": 4650,
-    "imgUrl": "https://www.passalaco.com.br/img/4650.jpg",
+    "_id": 4674,
+    "img": 4674,
+    "imgUrl": "https://www.passalaco.com.br/img/4674.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Sapinha",
@@ -42049,14 +42160,15 @@
   },
   {
     "nome": "Shrek",
-    "_id": 1286,
-    "img": 1286,
-    "imgUrl": "https://www.passalaco.com.br/img/1286.jpg",
+    "_id": 1284,
+    "img": 1284,
+    "imgUrl": "https://www.passalaco.com.br/img/1284.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-07-27 11:13:59"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Shrek",
@@ -42271,15 +42383,15 @@
   },
   {
     "nome": "Sininho Bebe",
-    "_id": 3813,
-    "img": 3813,
-    "imgUrl": "https://www.passalaco.com.br/img/3813.jpg",
+    "_id": 3814,
+    "img": 3814,
+    "imgUrl": "https://www.passalaco.com.br/img/3814.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Sino",
@@ -42427,15 +42539,15 @@
   },
   {
     "nome": "Soldadinho de Chumbo",
-    "_id": 7133,
-    "img": 7133,
-    "imgUrl": "https://www.passalaco.com.br/img/7133.jpg",
+    "_id": 7132,
+    "img": 7132,
+    "imgUrl": "https://www.passalaco.com.br/img/7132.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Soldadinho de Chumbo",
@@ -42528,15 +42640,15 @@
   },
   {
     "nome": "Soldado",
-    "_id": 7218,
-    "img": 7218,
-    "imgUrl": "https://www.passalaco.com.br/img/7218.jpg",
+    "_id": 7217,
+    "img": 7217,
+    "imgUrl": "https://www.passalaco.com.br/img/7217.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Soldado",
@@ -43206,15 +43318,15 @@
   },
   {
     "nome": "Super Homem",
-    "_id": 7529,
-    "img": 7529,
-    "imgUrl": "https://www.passalaco.com.br/img/7529.jpg",
+    "_id": 7531,
+    "img": 7531,
+    "imgUrl": "https://www.passalaco.com.br/img/7531.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Super Homem",
@@ -43317,15 +43429,15 @@
   },
   {
     "nome": "Super Homem Capa",
-    "_id": 7634,
-    "img": 7634,
-    "imgUrl": "https://www.passalaco.com.br/img/7634.jpg",
+    "_id": 7566,
+    "img": 7566,
+    "imgUrl": "https://www.passalaco.com.br/img/7566.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Super Mulher",
@@ -43752,12 +43864,12 @@
     "_id": 9907,
     "img": 9907,
     "imgUrl": "https://www.passalaco.com.br/img/9907.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 697,
+    "categoriaNome": "Filmes/TV",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "The Flash",
@@ -43806,15 +43918,15 @@
   },
   {
     "nome": "The Flash",
-    "_id": 4405,
-    "img": 4405,
-    "imgUrl": "https://www.passalaco.com.br/img/4405.jpg",
+    "_id": 5504,
+    "img": 5504,
+    "imgUrl": "https://www.passalaco.com.br/img/5504.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "The Flash",
@@ -43830,15 +43942,15 @@
   },
   {
     "nome": "The Flash",
-    "_id": 9067,
-    "img": 9067,
-    "imgUrl": "https://www.passalaco.com.br/img/9067.jpg",
+    "_id": 4421,
+    "img": 4421,
+    "imgUrl": "https://www.passalaco.com.br/img/4421.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "The Flash",
@@ -43931,15 +44043,15 @@
   },
   {
     "nome": "Thor",
-    "_id": 8291,
-    "img": 8291,
-    "imgUrl": "https://www.passalaco.com.br/img/8291.jpg",
+    "_id": 8290,
+    "img": 8290,
+    "imgUrl": "https://www.passalaco.com.br/img/8290.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Thor",
@@ -44341,15 +44453,15 @@
   },
   {
     "nome": "Tigresa",
-    "_id": 4671,
-    "img": 4671,
-    "imgUrl": "https://www.passalaco.com.br/img/4671.jpg",
+    "_id": 4670,
+    "img": 4670,
+    "imgUrl": "https://www.passalaco.com.br/img/4670.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Tigresa",
@@ -44584,15 +44696,15 @@
   },
   {
     "nome": "Tronco Trolls",
-    "_id": 7871,
-    "img": 7871,
-    "imgUrl": "https://www.passalaco.com.br/img/7871.jpg",
+    "_id": 7870,
+    "img": 7870,
+    "imgUrl": "https://www.passalaco.com.br/img/7870.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Tropa de Elite",
@@ -44728,17 +44840,6 @@
   },
   {
     "nome": "Unicornio",
-    "_id": 8479,
-    "img": 8479,
-    "imgUrl": "https://www.passalaco.com.br/img/8479.jpg",
-    "categoria": 0,
-    "categoriaNome": "Outras",
-    "sexo": "Feminina",
-    "tipo": "Infantil",
-    "criadoEm": "2026-07-27 11:13:59"
-  },
-  {
-    "nome": "Unicornio",
     "_id": 7082,
     "img": 7082,
     "imgUrl": "https://www.passalaco.com.br/img/7082.jpg",
@@ -44838,15 +44939,15 @@
   },
   {
     "nome": "Ursinho Pooh",
-    "_id": 3634,
-    "img": 3634,
-    "imgUrl": "https://www.passalaco.com.br/img/3634.jpg",
+    "_id": 5056,
+    "img": 5056,
+    "imgUrl": "https://www.passalaco.com.br/img/5056.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Ursinho Pooh",
@@ -44982,15 +45083,15 @@
   },
   {
     "nome": "Vaca",
-    "_id": 8108,
-    "img": 8108,
-    "imgUrl": "https://www.passalaco.com.br/img/8108.jpg",
+    "_id": 8107,
+    "img": 8107,
+    "imgUrl": "https://www.passalaco.com.br/img/8107.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Vaca",
@@ -45151,12 +45252,12 @@
     "_id": 4596,
     "img": 4596,
     "imgUrl": "https://www.passalaco.com.br/img/4596.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 2129,
+    "categoriaNome": "Halloween Adulto",
     "sexo": "Feminina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Vampira",
@@ -45196,12 +45297,12 @@
     "_id": 2452,
     "img": 2452,
     "imgUrl": "https://www.passalaco.com.br/img/2452.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 2130,
+    "categoriaNome": "Halloween Infantil",
     "sexo": "Feminina",
     "tipo": "Infantil",
     "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Vampira",
@@ -45395,12 +45496,12 @@
     "_id": 9277,
     "img": 9277,
     "imgUrl": "https://www.passalaco.com.br/img/9277.jpg",
-    "categoria": 3,
-    "categoriaNome": "Vitrine",
+    "categoria": 2129,
+    "categoriaNome": "Halloween Adulto",
     "sexo": "Masculina",
     "tipo": "Adulta",
     "criadoEm": "2026-07-27 11:13:59",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Vaquinha",
@@ -45715,15 +45816,15 @@
   },
   {
     "nome": "Viuva",
-    "_id": 1400,
-    "img": 1400,
-    "imgUrl": "https://www.passalaco.com.br/img/1400.jpg",
+    "_id": 3820,
+    "img": 3820,
+    "imgUrl": "https://www.passalaco.com.br/img/3820.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Viúva",
@@ -45850,15 +45951,15 @@
   },
   {
     "nome": "Wandinha",
-    "_id": 9213,
-    "img": 9213,
-    "imgUrl": "https://www.passalaco.com.br/img/9213.jpg",
+    "_id": 9215,
+    "img": 9215,
+    "imgUrl": "https://www.passalaco.com.br/img/9215.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Infantil",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Wandinha",
@@ -46155,15 +46256,15 @@
   },
   {
     "nome": "Xerife",
-    "_id": 3706,
-    "img": 3706,
-    "imgUrl": "https://www.passalaco.com.br/img/3706.jpg",
+    "_id": 4688,
+    "img": 4688,
+    "imgUrl": "https://www.passalaco.com.br/img/4688.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Feminina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-29 11:20:33",
-    "atualizadoEm": "2026-10-29 11:20:33"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Xerife",
@@ -46279,15 +46380,15 @@
   },
   {
     "nome": "Zorro",
-    "_id": 5576,
-    "img": 5576,
-    "imgUrl": "https://www.passalaco.com.br/img/5576.jpg",
+    "_id": 5575,
+    "img": 5575,
+    "imgUrl": "https://www.passalaco.com.br/img/5575.jpg",
     "categoria": 0,
     "categoriaNome": "Outras",
     "sexo": "Masculina",
     "tipo": "Adulta",
-    "criadoEm": "2026-10-19 09:53:45",
-    "atualizadoEm": "2026-10-19 09:53:45"
+    "criadoEm": "2026-12-18 13:00:24",
+    "atualizadoEm": "2026-12-18 13:00:24"
   },
   {
     "nome": "Zumbi",

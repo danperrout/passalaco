@@ -1,0 +1,32 @@
+{
+  "id": 7794,
+  "nome_original": "Mamae Noel",
+  "sexo": "Feminina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "vermelho",
+      "branco",
+      "preto"
+    ],
+    "pecas_inclusas": [
+      "vestido",
+      "chapeu de Natal",
+      "cinturão"
+    ],
+    "material_visual": "seda",
+    "estilo_corte": "corte mini",
+    "acessorios_visiveis": [
+      "chapeu de Natal",
+      "cinturão"
+    ],
+    "tematica_detalhada": "Fantasia de Santa Claus sensual"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/7794.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 7.32,
+  "data_analise": "2026-12-18T13:06:12Z",
+  "data_criacao": "2026-12-18T13:06:12.935886+00:00"
+}

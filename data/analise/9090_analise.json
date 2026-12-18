@@ -1,0 +1,29 @@
+{
+  "id": 9090,
+  "nome_original": "Cruela",
+  "sexo": "Feminina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "preto",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "manchas de vaca"
+    ],
+    "material_visual": "tecido leve com renda e tule",
+    "estilo_corte": "corte A assimétrico",
+    "acessorios_visiveis": [
+      "laço no cabelo",
+      "laço no peito"
+    ],
+    "tematica_detalhada": "fantasia inspirada em padrão de vaca (cow print) com estilo kawaii"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/9090.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 6.11,
+  "data_analise": "2026-12-18T13:02:52Z",
+  "data_criacao": "2026-12-18T13:02:52.378300+00:00"
+}

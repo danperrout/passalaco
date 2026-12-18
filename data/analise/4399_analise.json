@@ -1,0 +1,31 @@
+{
+  "id": 4399,
+  "nome_original": "Bope",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Preto",
+      "Branco"
+    ],
+    "pecas_inclusas": [
+      "Boina",
+      "Camiseta",
+      "Calça"
+    ],
+    "material_visual": "Tecido",
+    "estilo_corte": "Manga curta e calça comprida",
+    "acessorios_visiveis": [
+      "Boina com caveira",
+      "Patches/Insígnias"
+    ],
+    "tematica_detalhada": "Fantasia de pirata com boina e símbolos de caveira e ossos cruzados."
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/4399.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 13.64,
+  "data_analise": "2026-12-18T13:01:06Z",
+  "data_criacao": "2026-12-18T13:01:06.627873+00:00"
+}

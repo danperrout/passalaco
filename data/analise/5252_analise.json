@@ -1,0 +1,31 @@
+{
+  "id": 5252,
+  "nome_original": "Bruxinha Esqueleto",
+  "sexo": "Feminina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "preto",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "estampa de esqueleto",
+      "cintura com listras de costelas",
+      "estilo tutu"
+    ],
+    "material_visual": "tecido",
+    "estilo_corte": "curto e rodado",
+    "acessorios_visiveis": [
+      "headband com laço",
+      "luvas longas"
+    ],
+    "tematica_detalhada": "tema de esqueleto/ Halloween"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/5252.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 17.03,
+  "data_analise": "2026-12-18T13:01:25Z",
+  "data_criacao": "2026-12-18T13:01:25.213072+00:00"
+}

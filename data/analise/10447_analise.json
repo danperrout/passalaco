@@ -1,0 +1,33 @@
+{
+  "id": 10447,
+  "nome_original": "Palhaço Assassino",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Preto",
+      "Branco",
+      "Vermelho"
+    ],
+    "pecas_inclusas": [
+      "Macacão",
+      "Colarinho",
+      "Máscara"
+    ],
+    "material_visual": "Tecido",
+    "estilo_corte": "Macacão longo com metade xadrez (arlequim) e metade liso preto",
+    "acessorios_visiveis": [
+      "Máscara de palhaço",
+      "Colarinho vermelho",
+      "Luvas brancas"
+    ],
+    "tematica_detalhada": "Fantasia de palhaço assustador"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/10447.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 10.69,
+  "data_analise": "2026-12-18T13:07:35Z",
+  "data_criacao": "2026-12-18T13:07:35.845162+00:00"
+}

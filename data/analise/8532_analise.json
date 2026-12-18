@@ -1,0 +1,35 @@
+{
+  "id": 8532,
+  "nome_original": "Arlequina",
+  "sexo": "Feminina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Vermelho",
+      "Azul",
+      "Branco",
+      "Preto"
+    ],
+    "pecas_inclusas": [
+      "Jaqueta",
+      "Camiseta",
+      "Shorts",
+      "Cinto",
+      "Gargantilha"
+    ],
+    "material_visual": "Tecido brilhante (possível cetim ou couro sintético) e algodão",
+    "estilo_corte": "Jaqueta tipo bomber com mangas contrastantes e shorts curtos",
+    "acessorios_visiveis": [
+      "Gargantilha preta com texto",
+      "Cinto preto com tachas douradas"
+    ],
+    "tematica_detalhada": "Personagem Arlequina (Harley Quinn) com tema 'Daddy's Lil Monster'"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/8532.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 14.78,
+  "data_analise": "2026-12-18T13:00:44Z",
+  "data_criacao": "2026-12-18T13:00:44.224289+00:00"
+}

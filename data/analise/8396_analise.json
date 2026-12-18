@@ -1,0 +1,34 @@
+{
+  "id": 8396,
+  "nome_original": "Rainha de Copas",
+  "sexo": "Feminina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "vermelho",
+      "preto",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "vestido",
+      "colar de renda",
+      "coroa",
+      "luvas vermelhas"
+    ],
+    "material_visual": "tecido",
+    "estilo_corte": "corte medieval",
+    "acessorios_visiveis": [
+      "coroa",
+      "colar",
+      "luvas"
+    ],
+    "tematica_detalhada": "Rainha de Copas de Alice no País das Maravilhas"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/8396.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 8.56,
+  "data_analise": "2026-12-18T13:09:05Z",
+  "data_criacao": "2026-12-18T13:09:05.367465+00:00"
+}

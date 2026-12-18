@@ -1,0 +1,32 @@
+{
+  "id": 9075,
+  "nome_original": "Homem Aranha",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "vermelho",
+      "azul",
+      "dourado"
+    ],
+    "pecas_inclusas": [
+      "máscara/kapuzão",
+      "luvas brancas",
+      "botas vermelhas com detalhes dourados"
+    ],
+    "material_visual": "tecido sintético (poliéster/elastano) com estampa de teia",
+    "estilo_corte": "fantasia de corpo inteiro (jumpsuit) com capuz e calças integradas",
+    "acessorios_visiveis": [
+      "luvas brancas",
+      "botas vermelhas"
+    ],
+    "tematica_detalhada": "Fantasia de Homem-Aranha, traje vermelho e dourado com máscara completa"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/9075.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 13.26,
+  "data_analise": "2026-12-18T13:04:37Z",
+  "data_criacao": "2026-12-18T13:04:37.738255+00:00"
+}

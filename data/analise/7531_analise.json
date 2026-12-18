@@ -1,0 +1,32 @@
+{
+  "id": 7531,
+  "nome_original": "Super Homem",
+  "sexo": "Masculina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Azul",
+      "Vermelho",
+      "Amarelo"
+    ],
+    "pecas_inclusas": [
+      "Camiseta com capa",
+      "Bermuda",
+      "Cinto"
+    ],
+    "material_visual": "Tecido sintético (tipo spandex/lycra)",
+    "estilo_corte": "Manga curta, bermuda, capa presa nos ombros",
+    "acessorios_visiveis": [
+      "Capa vermelha",
+      "Cinto amarelo"
+    ],
+    "tematica_detalhada": "Fantasia do Super-Homem (Superman)"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/7531.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 5.84,
+  "data_analise": "2026-12-18T13:10:12Z",
+  "data_criacao": "2026-12-18T13:10:12.954311+00:00"
+}

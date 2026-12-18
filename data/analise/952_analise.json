@@ -1,0 +1,29 @@
+{
+  "id": 952,
+  "nome_original": "Narizinho",
+  "sexo": "Feminina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "azul",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "colarinho branco",
+      "detalhe de cintura branco",
+      "flor branca no peito",
+      "saia plissada"
+    ],
+    "material_visual": "tecido",
+    "estilo_corte": "vestido com saia plissada e colarinho Peter Pan",
+    "acessorios_visiveis": [],
+    "tematica_detalhada": "Personagem Alice inspirado em Alice no País das Maravilhas"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/952.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 13.61,
+  "data_analise": "2026-12-18T13:07:17Z",
+  "data_criacao": "2026-12-18T13:07:17.867994+00:00"
+}

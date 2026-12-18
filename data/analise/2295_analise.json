@@ -1,0 +1,33 @@
+{
+  "id": 2295,
+  "nome_original": "Rato",
+  "sexo": "Masculina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "cinza",
+      "branco",
+      "preto"
+    ],
+    "pecas_inclusas": [
+      "capacete com orelhas",
+      "body unificado",
+      "calça",
+      "luvas brancas"
+    ],
+    "material_visual": "plush",
+    "estilo_corte": "corte unificado (kigurumi)",
+    "acessorios_visiveis": [
+      "capacete",
+      "luvas"
+    ],
+    "tematica_detalhada": "fantasia de cachorro de pelúcia"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/2295.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 17.28,
+  "data_analise": "2026-12-18T13:09:33Z",
+  "data_criacao": "2026-12-18T13:09:33.973540+00:00"
+}

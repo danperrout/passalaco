@@ -1,0 +1,30 @@
+{
+  "id": 1078,
+  "nome_original": "Panico",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "preto",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "capa longa com capuz",
+      "máscara"
+    ],
+    "material_visual": "tecido sintético e plástico",
+    "estilo_corte": "longo, solto e com capuz",
+    "acessorios_visiveis": [
+      "máscara branca",
+      "luvas brancas"
+    ],
+    "tematica_detalhada": "Personagem Ghostface do filme Pânico (Scream)."
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/1078.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 5.44,
+  "data_analise": "2026-12-18T13:07:51Z",
+  "data_criacao": "2026-12-18T13:07:51.574846+00:00"
+}

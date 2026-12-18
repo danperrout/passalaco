@@ -1,0 +1,37 @@
+{
+  "id": 7558,
+  "nome_original": "La Casa de Papel",
+  "sexo": "Feminina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "vermelho",
+      "preto",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "macacão integral",
+      "capuz",
+      "máscara",
+      "luvas brancas",
+      "cinto preto",
+      "tirantes"
+    ],
+    "material_visual": "tecido",
+    "estilo_corte": "macacão integral com capuz",
+    "acessorios_visiveis": [
+      "máscara",
+      "luvas brancas",
+      "cinto preto",
+      "tirantes"
+    ],
+    "tematica_detalhada": "personagem inspirado no Salvador Dalí da série La Casa de Papel"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/7558.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 5.72,
+  "data_analise": "2026-12-18T13:05:40Z",
+  "data_criacao": "2026-12-18T13:05:40.896984+00:00"
+}

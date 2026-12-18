@@ -1,0 +1,33 @@
+{
+  "id": 8681,
+  "nome_original": "Mamae Noel",
+  "sexo": "Feminina",
+  "tipo": "Infantil",
+  "categoriaNome": "Vitrine",
+  "analise_visual": {
+    "cores_predominantes": [
+      "vermelho",
+      "branco",
+      "preto"
+    ],
+    "pecas_inclusas": [
+      "chapeu de Natal",
+      "vestido",
+      "bota",
+      "luvas"
+    ],
+    "material_visual": "tecido com pelúcia",
+    "estilo_corte": "traje tradicional de Santa Claus",
+    "acessorios_visiveis": [
+      "chapeu",
+      "bota"
+    ],
+    "tematica_detalhada": "personagem de Natal (Santa Claus)"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/8681.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 9.52,
+  "data_analise": "2026-12-18T13:06:23Z",
+  "data_criacao": "2026-12-18T13:06:23.161964+00:00"
+}

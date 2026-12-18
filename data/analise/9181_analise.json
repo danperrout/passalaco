@@ -1,0 +1,33 @@
+{
+  "id": 9181,
+  "nome_original": "Chapolim",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "vermelho",
+      "amarelo"
+    ],
+    "pecas_inclusas": [
+      "camisa de manga longa vermelha",
+      "shorts amarelos",
+      "calças vermelhas",
+      "touca com antenas",
+      "luvas brancas"
+    ],
+    "material_visual": "tecido elástico tipo spandex",
+    "estilo_corte": "ajustado ao corpo",
+    "acessorios_visiveis": [
+      "antenas na cabeça",
+      "luvas brancas"
+    ],
+    "tematica_detalhada": "Personagem Chapolin Colorado."
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/9181.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 8.63,
+  "data_analise": "2026-12-18T13:02:21Z",
+  "data_criacao": "2026-12-18T13:02:21.268207+00:00"
+}

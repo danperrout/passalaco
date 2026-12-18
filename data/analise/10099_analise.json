@@ -1,0 +1,35 @@
+{
+  "id": 10099,
+  "nome_original": "Papai Noel Super Luxo",
+  "sexo": "Masculina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "vermelho",
+      "branco",
+      "dourado"
+    ],
+    "pecas_inclusas": [
+      "chapéu",
+      "casaco",
+      "calça",
+      "luvas",
+      "botas"
+    ],
+    "material_visual": "veludo e pelúcia sintética",
+    "estilo_corte": "tradicional de Papai Noel, casaco longo com barras de pele",
+    "acessorios_visiveis": [
+      "chapéu com estrela dourada",
+      "luvas brancas",
+      "calçados pretos"
+    ],
+    "tematica_detalhada": "Personagem de Papai Noel temático de Natal."
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/10099.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 8.56,
+  "data_analise": "2026-12-18T13:08:21Z",
+  "data_criacao": "2026-12-18T13:08:21.211446+00:00"
+}

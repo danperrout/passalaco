@@ -1,0 +1,31 @@
+{
+  "id": 8679,
+  "nome_original": "Mamae Noel",
+  "sexo": "Feminina",
+  "tipo": "Infantil",
+  "categoriaNome": "Vitrine",
+  "analise_visual": {
+    "cores_predominantes": [
+      "vermelho",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "chapeu de Santa",
+      "vestido",
+      "cintura com faixa"
+    ],
+    "material_visual": "tecido vermelho com pelúcia branca",
+    "estilo_corte": "corte A-line com saia rodada",
+    "acessorios_visiveis": [
+      "chapeu de Santa",
+      "cintura com faixa"
+    ],
+    "tematica_detalhada": "Traje de Santa Claus"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/8679.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 8.32,
+  "data_analise": "2026-12-18T13:06:32Z",
+  "data_criacao": "2026-12-18T13:06:32.516548+00:00"
+}

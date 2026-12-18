@@ -1,0 +1,34 @@
+{
+  "id": 6100,
+  "nome_original": "Esqueleto",
+  "sexo": "Masculina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "preto",
+      "branco"
+    ],
+    "pecas_inclusas": [
+      "máscara de crânio",
+      "costelas",
+      "vértebras",
+      "bacia pélvica",
+      "fêmur",
+      "tíbia"
+    ],
+    "material_visual": "tecido elástico",
+    "estilo_corte": "fantasia de corpo inteiro",
+    "acessorios_visiveis": [
+      "máscara de crânio",
+      "óculos escuros"
+    ],
+    "tematica_detalhada": "personagem de esqueleto com máscara de crânio e óculos escuros"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/6100.jpg",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 20.67,
+  "data_analise": "2026-12-18T13:03:42Z",
+  "data_criacao": "2026-12-18T13:03:42.599506+00:00"
+}

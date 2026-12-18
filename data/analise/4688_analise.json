@@ -1,0 +1,32 @@
+{
+  "id": 4688,
+  "nome_original": "Xerife",
+  "sexo": "Feminina",
+  "tipo": "Adulta",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "Preto",
+      "Branco"
+    ],
+    "pecas_inclusas": [
+      "Camisa branca de manga bufante",
+      "Colete preto estilo corset",
+      "Shorts ou saia curta preta",
+      "Gravata borboleta"
+    ],
+    "material_visual": "Tecido sintético",
+    "estilo_corte": "Gótico Lolita / Victoriano",
+    "acessorios_visiveis": [
+      "Gravata borboleta preta",
+      "Cinto com fivela dourada"
+    ],
+    "tematica_detalhada": "Fantasia no estilo Gótico Lolita ou empregada vitoriana."
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/4688.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 15.11,
+  "data_analise": "2026-12-18T13:10:52Z",
+  "data_criacao": "2026-12-18T13:10:52.254254+00:00"
+}

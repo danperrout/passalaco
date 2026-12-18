@@ -1,0 +1,25 @@
+{
+  "id": 4716,
+  "nome_original": "Macaco",
+  "sexo": "Feminina",
+  "tipo": "Infantil",
+  "categoriaNome": "Outras",
+  "analise_visual": {
+    "cores_predominantes": [
+      "marrom"
+    ],
+    "pecas_inclusas": [
+      "fantasia inteira com capuz"
+    ],
+    "material_visual": "pelúcia sintética",
+    "estilo_corte": "manga longa com capuz integrado",
+    "acessorios_visíveis": [],
+    "tematica_detalhada": "Fantasia de urso ou criatura peluda marrom"
+  },
+  "imgUrl": "https://www.passalaco.com.br/img/4716.jpg",
+  "modelo": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "openrouter",
+  "tempo_analise_sec": 8.35,
+  "data_analise": "2026-12-18T13:05:51Z",
+  "data_criacao": "2026-12-18T13:05:51.333044+00:00"
+}
