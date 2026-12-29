@@ -208,6 +208,10 @@ body.is-scrolled .topbar {
     margin-left: auto;
 }
 
+.btn-label-short {
+    display: none;
+}
+
 .search-clear {
     position: absolute;
     right: 4px;
@@ -2229,16 +2233,32 @@ body.is-scrolled .topbar {
 
     .search input {
         font-size: 16px; /* evita zoom automático no iOS */
+        padding-left: 32px;
+    }
+
+    /* Sem texto, o "x" de limpar está oculto: devolve o espaço ao placeholder */
+    .search input:placeholder-shown {
+        padding-right: 8px;
     }
 
     .btn-label {
         display: none;
     }
 
+    /* No celular o sorteio é a ação de destaque do topo: pílula vermelha sólida com rótulo curto */
     #randomSearchButton {
-        width: 36px;
-        padding: 0;
-        font-size: 17px;
+        gap: 5px;
+        height: 38px;
+        padding: 0 13px 0 11px;
+        background: var(--tint);
+        color: #fff;
+        font-size: 15px;
+        font-weight: 700;
+        box-shadow: 0 4px 12px rgba(var(--tint-rgb), 0.32);
+    }
+
+    #randomSearchButton .btn-label-short {
+        display: inline;
     }
 
     .grid {
@@ -2493,5 +2513,30 @@ body.is-scrolled .topbar {
 
     .card-media {
         box-shadow: 0 0 0 1px var(--separator);
+    }
+}
+
+/* Celulares estreitos (≤ 380px): aperta o topo para a busca e o "Sortear" caberem juntos */
+@media (max-width: 380px) {
+    .topbar-inner {
+        gap: 8px;
+    }
+
+    .brand img {
+        height: 32px;
+    }
+
+    .search-icon {
+        left: 9px;
+    }
+
+    .search input {
+        padding-left: 29px;
+    }
+
+    #randomSearchButton {
+        gap: 4px;
+        padding: 0 11px 0 9px;
+        font-size: 14px;
     }
 }
