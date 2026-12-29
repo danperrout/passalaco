@@ -208,7 +208,8 @@ body.is-scrolled .topbar {
     margin-left: auto;
 }
 
-.btn-label-short {
+/* Botão dedicado de sorteio: só no celular, logo abaixo da faixa de categorias */
+.random-cta {
     display: none;
 }
 
@@ -2138,6 +2139,40 @@ body.is-scrolled .topbar {
         margin: 2px 4px 0;
     }
 
+    /* O sorteio sai do topo e ganha um botão próprio, em destaque, abaixo das categorias */
+    #randomSearchButton {
+        display: none;
+    }
+
+    .random-cta {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: 100%;
+        min-height: 48px;
+        margin: 0 0 20px;
+        padding: 0 20px;
+        border: 0;
+        border-radius: 14px;
+        background: var(--tint);
+        color: #fff;
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        box-shadow: 0 6px 16px rgba(var(--tint-rgb), 0.28);
+        transition: transform 100ms ease-out;
+    }
+
+    .random-cta:active {
+        transform: scale(0.98);
+    }
+
+    .random-cta-dice {
+        font-size: 20px;
+        line-height: 1;
+    }
+
     .sidebar-title {
         position: absolute;
         width: 1px;
@@ -2233,32 +2268,16 @@ body.is-scrolled .topbar {
 
     .search input {
         font-size: 16px; /* evita zoom automático no iOS */
-        padding-left: 32px;
-    }
-
-    /* Sem texto, o "x" de limpar está oculto: devolve o espaço ao placeholder */
-    .search input:placeholder-shown {
-        padding-right: 8px;
     }
 
     .btn-label {
         display: none;
     }
 
-    /* No celular o sorteio é a ação de destaque do topo: pílula vermelha sólida com rótulo curto */
     #randomSearchButton {
-        gap: 5px;
-        height: 38px;
-        padding: 0 13px 0 11px;
-        background: var(--tint);
-        color: #fff;
-        font-size: 15px;
-        font-weight: 700;
-        box-shadow: 0 4px 12px rgba(var(--tint-rgb), 0.32);
-    }
-
-    #randomSearchButton .btn-label-short {
-        display: inline;
+        width: 36px;
+        padding: 0;
+        font-size: 17px;
     }
 
     .grid {
@@ -2513,30 +2532,5 @@ body.is-scrolled .topbar {
 
     .card-media {
         box-shadow: 0 0 0 1px var(--separator);
-    }
-}
-
-/* Celulares estreitos (≤ 380px): aperta o topo para a busca e o "Sortear" caberem juntos */
-@media (max-width: 380px) {
-    .topbar-inner {
-        gap: 8px;
-    }
-
-    .brand img {
-        height: 32px;
-    }
-
-    .search-icon {
-        left: 9px;
-    }
-
-    .search input {
-        padding-left: 29px;
-    }
-
-    #randomSearchButton {
-        gap: 4px;
-        padding: 0 11px 0 9px;
-        font-size: 14px;
     }
 }

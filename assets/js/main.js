@@ -73,6 +73,7 @@ const emptyClearButton = document.getElementById('emptyClearButton');
 const resultsCountContainer = document.getElementById('resultsCount');
 const pageTitle = document.getElementById('pageTitle');
 const randomSearchButton = document.getElementById('randomSearchButton');
+const mobileRandomButton = document.getElementById('mobileRandomButton');
 const paginationContainer = document.getElementById('paginationContainer');
 const mainContent = document.getElementById('mainContent');
 const homeView = document.getElementById('homeView');
@@ -2754,6 +2755,10 @@ function initializeApp() {
     randomSearchButton.addEventListener('click', () => {
         trackEvent('fantasia_sortear_click', { origem: 'topbar' });
         openRandomCostume(randomSearchButton);
+    });
+    mobileRandomButton.addEventListener('click', () => {
+        trackEvent('fantasia_sortear_click', { origem: 'mobile_cta' });
+        openRandomCostume(mobileRandomButton.querySelector('.random-cta-dice'));
     });
     sheetAnotherButton.addEventListener('click', () => {
         trackEvent('fantasia_sortear_click', { origem: 'sheet' });
